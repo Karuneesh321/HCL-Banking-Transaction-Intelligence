@@ -55,4 +55,52 @@ A banking transaction intelligence solution designed to process banking data, id
 - Power BI dashboard
 - Testing and project documentation
 
+## MySQL Database Setup and Execution
+
+### Database Name
+`banking_transaction_system`
+
+### Database Tables
+
+| Table | Expected Records |
+|---|---:|
+| Customers | 1,000 |
+| Branches | 20 |
+| Accounts | 1,190 |
+| Transactions | 29,561 |
+| **Total** | **31,771** |
+
+### Database Features
+
+- Primary keys and foreign key relationships
+- Data integrity constraints
+- Indexes for faster transaction searches
+- CSV data import using Python MySQL Connector
+- Automated record-count validation
+- Referential integrity checks
+- Final database audit
+
+### Execution Steps
+
+1. Install dependencies:
+
+   `python -m pip install -r requirements.txt`
+
+2. Create the database and tables using the SQL scripts in the `sql/` folder.
+
+3. Import cleaned banking datasets:
+
+   `python src/import_banking_data.py`
+
+4. Validate records and relationships:
+
+   `python src/validate_database.py`
+
+5. Run the final database audit:
+
+   `python src/final_database_audit.py`
+
+For detailed instructions, refer to `docs/execution_guide.md`.
+
+
 **Note:** Suspicious activity alerts indicate transactions requiring further investigation and do not establish confirmed fraud.
