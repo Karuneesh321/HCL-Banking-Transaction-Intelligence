@@ -1,0 +1,21 @@
+branch_id,branch_name,city,state,branch_manager
+BR001,Bengaluru Main Branch,Bengaluru,Karnataka,Kavya Das
+BR002,Mysuru Main Branch,Mysuru,Karnataka,Divya Patel
+BR003,Belagavi Main Branch,Belagavi,Karnataka,Divya Shetty
+BR004,Hubballi Main Branch,Hubballi,Karnataka,Sneha Gupta
+BR005,Mangaluru Main Branch,Mangaluru,Karnataka,Pooja Kumar
+BR006,Mumbai Main Branch,Mumbai,Maharashtra,Kiran Gowda
+BR007,Pune Main Branch,Pune,Maharashtra,Meera Yadav
+BR008,Nagpur Main Branch,Nagpur,Maharashtra,Isha Verma
+BR009,Hyderabad Main Branch,Hyderabad,Telangana,Sanjay Patel
+BR010,Chennai Main Branch,Chennai,Tamil Nadu,Kavya Reddy
+BR011,Coimbatore Main Branch,Coimbatore,Tamil Nadu,Arjun Singh
+BR012,Kochi Main Branch,Kochi,Kerala,Aarav Gupta
+BR013,Thiruvananthapuram Main Branch,Thiruvananthapuram,Kerala,Varun Reddy
+BR014,Delhi Main Branch,Delhi,Delhi,Rahul Gupta
+BR015,Jaipur Main Branch,Jaipur,Rajasthan,Aditya Shah
+BR016,Ahmedabad Main Branch,Ahmedabad,Gujarat,Sneha Patel
+BR017,Surat Main Branch,Surat,Gujarat,Rahul Joshi
+BR018,Kolkata Main Branch,Kolkata,West Bengal,Rahul Gupta
+BR019,Lucknow Main Branch,Lucknow,Uttar Pradesh,Nisha Nair
+BR020,Patna Main Branch,Patna,Bihar,Meera Das
