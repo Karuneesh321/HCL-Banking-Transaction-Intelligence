@@ -1,0 +1,450 @@
+dataset,record_id,classification,reason,account_id,customer_id,branch_name,branch_id,account_type,account_open_date,account_status,available_balance,transaction_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status
+Accounts,ACC001191,Incomplete,Missing customer_id; ,ACC001191,,Nagpur Main Branch,BR008,Current,2025-11-21,Inactive,432867.59,,,,,,,,,
+Accounts,ACC001192,Incomplete,Missing customer_id; ,ACC001192,,Chennai Main Branch,BR010,Savings,2023-09-09,Active,117627.87,,,,,,,,,
+Accounts,ACC001193,Incomplete,Missing customer_id; ,ACC001193,,Mysuru Main Branch,BR002,Savings,2024-08-04,Active,231239.17,,,,,,,,,
+Accounts,ACC001194,Incomplete,Missing customer_id; ,ACC001194,,Kochi Main Branch,BR012,Savings,2018-11-12,Active,385295.40,,,,,,,,,
+Accounts,ACC001195,Incomplete,Missing customer_id; ,ACC001195,,Hyderabad Main Branch,BR009,Savings,2024-12-31,Active,279664.96,,,,,,,,,
+Accounts,ACC001196,Invalid,Customer reference does not exist; ,ACC001196,CUST999999,Mumbai Main Branch,BR006,Savings,2022-06-23,Active,471733.65,,,,,,,,,
+Accounts,ACC001197,Invalid,Customer reference does not exist; ,ACC001197,CUST999999,Coimbatore Main Branch,BR011,Current,2025-03-29,Active,170571.30,,,,,,,,,
+Accounts,ACC001198,Invalid,Customer reference does not exist; ,ACC001198,CUST999999,Coimbatore Main Branch,BR011,Savings,2023-02-18,Active,389543.06,,,,,,,,,
+Accounts,ACC001199,Invalid,Customer reference does not exist; ,ACC001199,CUST999999,Coimbatore Main Branch,BR011,Savings,2021-08-29,Active,392893.55,,,,,,,,,
+Accounts,ACC001200,Invalid,Customer reference does not exist; ,ACC001200,CUST999999,Mumbai Main Branch,BR006,Current,2017-11-23,Active,165795.01,,,,,,,,,
+Transactions,TXN000517,Invalid,Exact duplicate record,ACC001008,,,,,,,,TXN000517,2026-09-14,00:10:06,Debit,8361.73,UPI,Demo Restaurant,Surat,Success
+Transactions,TXN000513,Invalid,Exact duplicate record,ACC000453,,,,,,,,TXN000513,2026-11-10,19:25:29,Debit,39195.01,IMPS,Bank Transfer,Delhi,Success
+Transactions,TXN000539,Invalid,Exact duplicate record,ACC000605,,,,,,,,TXN000539,2026-08-10,19:38:42,Debit,4543.96,UPI,Demo Electronics,Kolkata,Success
+Transactions,TXN000537,Invalid,Exact duplicate record,ACC001179,,,,,,,,TXN000537,2026-11-22,18:05:21,Debit,407.05,UPI,Demo Travel Agency,Bengaluru,Success
+Transactions,TXN000548,Invalid,Exact duplicate record,ACC000892,,,,,,,,TXN000548,2026-09-25,04:27:13,Debit,6380.77,UPI,Demo Hospital,Pune,Success
+Transactions,TXN000510,Invalid,Exact duplicate record,ACC000160,,,,,,,,TXN000510,2026-09-07,06:49:14,Debit,6073.60,UPI,Demo Online Store,Bengaluru,Success
+Transactions,TXN000507,Invalid,Exact duplicate record,ACC000486,,,,,,,,TXN000507,2026-01-24,14:49:01,Credit,501.34,Card,Demo Online Store,Mangaluru,Failed
+Transactions,TXN000533,Invalid,Exact duplicate record,ACC000909,,,,,,,,TXN000533,2026-04-21,18:47:23,Debit,1440.53,UPI,Bank Transfer,Bengaluru,Success
+Transactions,TXN000536,Invalid,Exact duplicate record,ACC000556,,,,,,,,TXN000536,2026-08-24,09:54:56,Credit,3610.98,Card,Demo Pharmacy,Coimbatore,Success
+Transactions,TXN000550,Invalid,Exact duplicate record,ACC001035,,,,,,,,TXN000550,2026-07-10,09:11:59,Credit,4814.78,UPI,Demo Electronics,Mysuru,Success
+Transactions,TXN000519,Invalid,Exact duplicate record,ACC000252,,,,,,,,TXN000519,2026-09-27,03:54:35,Debit,18157.87,IMPS,Demo Online Store,Ahmedabad,Success
+Transactions,TXN000541,Invalid,Exact duplicate record,ACC000254,,,,,,,,TXN000541,2026-05-18,08:55:12,Credit,3810.08,IMPS,Demo Fuel Station,Coimbatore,Success
+Transactions,TXN000512,Invalid,Exact duplicate record,ACC000347,,,,,,,,TXN000512,2026-05-24,00:49:21,Debit,735.83,Card,Demo Utility Services,Mysuru,Success
+Transactions,TXN000528,Invalid,Exact duplicate record,ACC000236,,,,,,,,TXN000528,2026-10-08,11:12:05,Debit,22499.88,IMPS,Demo Clothing Store,Pune,Success
+Transactions,TXN000534,Invalid,Exact duplicate record,ACC000451,,,,,,,,TXN000534,2026-06-17,04:54:06,Debit,3500.00,ATM,Demo Online Store,Lucknow,Success
+Transactions,TXN000501,Invalid,Exact duplicate record,ACC000270,,,,,,,,TXN000501,2026-04-30,04:28:12,Debit,1796.06,UPI,Demo Hospital,Surat,Success
+Transactions,TXN000544,Invalid,Exact duplicate record,ACC000082,,,,,,,,TXN000544,2026-09-04,09:56:31,Debit,8722.43,UPI,Demo Pharmacy,Mysuru,Success
+Transactions,TXN000511,Invalid,Exact duplicate record,ACC000716,,,,,,,,TXN000511,2026-06-08,12:07:03,Credit,2947.69,UPI,Demo Supermarket,Surat,Failed
+Transactions,TXN000531,Invalid,Exact duplicate record,ACC000808,,,,,,,,TXN000531,2026-05-05,10:41:17,Debit,3500.00,ATM,Demo Pharmacy,Mumbai,Success
+Transactions,TXN000532,Invalid,Exact duplicate record,ACC000636,,,,,,,,TXN000532,2026-07-11,13:49:42,Debit,19000.00,ATM,Demo Travel Agency,Mangaluru,Success
+Transactions,TXN000543,Invalid,Exact duplicate record,ACC000673,,,,,,,,TXN000543,2026-01-15,21:30:42,Debit,8006.43,Card,Demo Travel Agency,Chennai,Success
+Transactions,TXN000545,Invalid,Exact duplicate record,ACC000420,,,,,,,,TXN000545,2026-04-14,00:38:42,Debit,16000.00,ATM,Demo Restaurant,Kochi,Success
+Transactions,TXN000520,Invalid,Exact duplicate record,ACC001197,,,,,,,,TXN000520,2026-07-16,08:56:18,Debit,2311.19,UPI,Demo Clothing Store,Coimbatore,Success
+Transactions,TXN000525,Invalid,Exact duplicate record,ACC000222,,,,,,,,TXN000525,2026-02-19,02:06:51,Credit,4256.70,Card,Demo Electronics,Lucknow,Success
+Transactions,TXN000502,Invalid,Exact duplicate record,ACC000044,,,,,,,,TXN000502,2026-06-20,20:15:06,Debit,6381.05,UPI,Demo Travel Agency,Kochi,Success
+Transactions,TXN000535,Invalid,Exact duplicate record,ACC000611,,,,,,,,TXN000535,2026-03-06,07:26:03,Debit,8854.64,UPI,Demo Restaurant,Mumbai,Success
+Transactions,TXN000516,Invalid,Exact duplicate record,ACC001170,,,,,,,,TXN000516,2026-10-13,00:55:17,Debit,26435.04,IMPS,Demo Supermarket,Mumbai,Success
+Transactions,TXN000504,Invalid,Exact duplicate record,ACC000145,,,,,,,,TXN000504,2026-06-21,01:11:37,Debit,43465.86,IMPS,Demo Fuel Station,Mumbai,Success
+Transactions,TXN000518,Invalid,Exact duplicate record,ACC000522,,,,,,,,TXN000518,2026-05-08,15:33:41,Debit,22845.48,IMPS,Bank Transfer,Hubballi,Success
+Transactions,TXN000509,Invalid,Exact duplicate record,ACC001090,,,,,,,,TXN000509,2026-01-31,01:53:18,Debit,8228.70,UPI,Demo Clothing Store,Ahmedabad,Success
+Transactions,TXN000538,Invalid,Exact duplicate record,ACC001149,,,,,,,,TXN000538,2026-11-07,07:08:42,Debit,12000.00,ATM,Demo Pharmacy,Ahmedabad,Success
+Transactions,TXN000523,Invalid,Exact duplicate record,ACC001078,,,,,,,,TXN000523,2026-02-27,15:10:29,Debit,67590.56,NEFT,Demo Hospital,Coimbatore,Success
+Transactions,TXN000508,Invalid,Exact duplicate record,ACC001154,,,,,,,,TXN000508,2026-10-06,23:13:16,Debit,5074.31,UPI,Demo Electronics,Patna,Success
+Transactions,TXN000542,Invalid,Exact duplicate record,ACC001082,,,,,,,,TXN000542,2026-05-11,05:34:08,Debit,58501.37,NEFT,Bank Transfer,Mangaluru,Success
+Transactions,TXN000549,Invalid,Exact duplicate record,ACC001134,,,,,,,,TXN000549,2026-09-13,03:08:00,Credit,21888.47,Card,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN000524,Invalid,Exact duplicate record,ACC000040,,,,,,,,TXN000524,2026-03-06,18:25:04,Debit,9301.95,UPI,Bank Transfer,Chennai,Success
+Transactions,TXN000529,Invalid,Exact duplicate record,ACC000960,,,,,,,,TXN000529,2026-10-15,15:48:03,Credit,1354.71,UPI,Demo Fuel Station,Delhi,Success
+Transactions,TXN000506,Invalid,Exact duplicate record,ACC000089,,,,,,,,TXN000506,2026-03-13,13:23:08,Debit,1144.69,Card,Bank Transfer,Pune,Success
+Transactions,TXN000521,Invalid,Exact duplicate record,ACC000491,,,,,,,,TXN000521,2026-08-10,02:39:15,Credit,6199.10,Card,Demo Clothing Store,Pune,Failed
+Transactions,TXN000530,Invalid,Exact duplicate record,ACC001087,,,,,,,,TXN000530,2026-02-02,12:58:28,Debit,6742.33,UPI,Demo Hospital,Kolkata,Success
+Transactions,TXN000514,Invalid,Exact duplicate record,ACC000734,,,,,,,,TXN000514,2026-03-25,10:43:17,Debit,5000.00,ATM,Demo Clothing Store,Mangaluru,Success
+Transactions,TXN000526,Invalid,Exact duplicate record,ACC000287,,,,,,,,TXN000526,2026-07-19,23:11:19,Credit,8923.76,Card,Demo Clothing Store,Belagavi,Success
+Transactions,TXN000547,Invalid,Exact duplicate record,ACC000014,,,,,,,,TXN000547,2026-06-18,16:08:40,Debit,6000.00,ATM,Demo Supermarket,Chennai,Success
+Transactions,TXN000546,Invalid,Exact duplicate record,ACC000285,,,,,,,,TXN000546,2026-03-19,02:50:03,Debit,7235.60,UPI,Demo Pharmacy,Kolkata,Success
+Transactions,TXN000515,Invalid,Exact duplicate record,ACC000174,,,,,,,,TXN000515,2026-01-31,00:35:41,Credit,24945.54,Card,ATM Withdrawal,Kolkata,Success
+Transactions,TXN000527,Invalid,Exact duplicate record,ACC001189,,,,,,,,TXN000527,2026-04-04,18:20:11,Credit,8984.56,UPI,Demo Utility Services,Hyderabad,Success
+Transactions,TXN000540,Invalid,Exact duplicate record,ACC000261,,,,,,,,TXN000540,2026-06-22,14:09:19,Credit,4500.00,ATM,Demo Restaurant,Bengaluru,Success
+Transactions,TXN000505,Invalid,Exact duplicate record,ACC000485,,,,,,,,TXN000505,2026-09-02,19:10:39,Debit,5893.54,Card,ATM Withdrawal,Jaipur,Success
+Transactions,TXN000522,Invalid,Exact duplicate record,ACC000298,,,,,,,,TXN000522,2026-08-24,04:05:40,Debit,824.24,UPI,Demo Clothing Store,Bengaluru,Success
+Transactions,TXN000503,Invalid,Exact duplicate record,ACC000466,,,,,,,,TXN000503,2026-06-08,16:31:46,Debit,15297.18,Card,Demo Online Store,Patna,Success
+Transactions,TXN025059,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN025059,2026-07-15,11:32:58,Debit,11963.3,NEFT,Demo Fuel Station,Hyderabad,Success
+Transactions,TXN005122,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN005122,2026-01-08,02:25:19,Debit,13000.0,ATM,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN019993,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN019993,2026-04-18,16:08:23,Credit,3258.62,UPI,Demo Fuel Station,Coimbatore,Success
+Transactions,TXN025507,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN025507,2026-03-05,10:50:09,Credit,49305.85,NEFT,Demo Utility Services,Hyderabad,Success
+Transactions,TXN011741,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN011741,2026-04-08,15:38:30,Debit,8421.69,UPI,Demo Fuel Station,Chennai,Success
+Transactions,TXN026051,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN026051,2026-09-23,18:16:35,Debit,1173.7,UPI,Demo Fuel Station,Kochi,Success
+Transactions,TXN025274,Invalid,Negative amount requires verification; ,ACC000994,,,,,,,,TXN025274,2026-06-03,23:11:57,Debit,-4000.0,ATM,Demo Pharmacy,Coimbatore,Success
+Transactions,TXN014419,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN014419,2026-07-15,06:14:10,Debit,17183.29,Card,Demo Hospital,Hyderabad,Success
+Transactions,TXN023491,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN023491,2026-08-23,11:41:07,Credit,3453.36,UPI,Demo Supermarket,Chennai,Success
+Transactions,TXN010884,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN010884,2026-10-30,19:08:53,Debit,3500.0,ATM,Demo Restaurant,Mumbai,Success
+Transactions,TXN002905,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN002905,2026-06-18,19:04:40,Debit,4278.68,Card,Demo Online Store,Coimbatore,Success
+Transactions,TXN012706,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN012706,2026-08-27,15:04:53,Credit,41282.92,NEFT,Demo Restaurant,Coimbatore,Success
+Transactions,TXN022257,Invalid,Invalid transaction_status; ,ACC001111,,,,,,,,TXN022257,2026-09-27,22:45:12,Debit,9470.22,UPI,Demo Restaurant,Hyderabad,
+Transactions,TXN003411,Incomplete,Missing account_id; ,,,,,,,,,TXN003411,2026-09-20,22:06:17,Credit,16313.89,IMPS,Demo Hospital,Kochi,Success
+Transactions,TXN007913,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN007913,2026-07-08,16:23:22,Debit,13374.33,NEFT,Demo Electronics,Mumbai,Success
+Transactions,TXN005501,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN005501,2026-11-19,23:18:10,Credit,500.0,ATM,Demo Fuel Station,Chennai,Failed
+Transactions,TXN026446,Incomplete,Missing transaction_amount; ,ACC000213,,,,,,,,TXN026446,2026-04-13,20:48:44,Debit,,ATM,Bank Transfer,Hubballi,Success
+Transactions,TXN023797,Invalid,Negative amount requires verification; ,ACC000109,,,,,,,,TXN023797,2026-05-11,14:42:20,Credit,-6886.13,UPI,Bank Transfer,Mangaluru,Success
+Transactions,TXN013317,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN013317,2026-03-28,11:42:59,Credit,2717.77,UPI,ATM Withdrawal,Mumbai,Success
+Transactions,TXN008687,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN008687,2026-04-05,20:38:19,Debit,74622.31,NEFT,Demo Pharmacy,Mumbai,Success
+Transactions,TXN017589,Incomplete,Missing account_id; ,,,,,,,,,TXN017589,2026-10-14,00:00:35,Credit,15742.93,Card,Demo Online Store,Thiruvananthapuram,Success
+Transactions,TXN005437,Invalid,Invalid transaction_type; ,ACC000988,,,,,,,,TXN005437,2026-10-09,03:41:24,,3527.08,UPI,Demo Fuel Station,Coimbatore,Success
+Transactions,TXN015545,Incomplete,Missing account_id; ,,,,,,,,,TXN015545,2026-11-15,13:25:57,Debit,10961.49,Card,Demo Travel Agency,Delhi,Success
+Transactions,TXN029405,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN029405,2026-08-15,06:47:41,Credit,17500.0,ATM,ATM Withdrawal,Mumbai,Success
+Transactions,TXN006629,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN006629,2026-04-08,20:07:44,Debit,4000.0,ATM,Demo Travel Agency,Kochi,Success
+Transactions,TXN004581,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN004581,2026-02-01,00:12:28,Debit,8672.55,UPI,Demo Electronics,Hyderabad,Success
+Transactions,TXN011936,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN011936,2026-08-22,19:07:22,Debit,1626.29,UPI,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN019403,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN019403,2026-10-01,06:09:02,Debit,9951.38,NEFT,Demo Fuel Station,Mumbai,Success
+Transactions,TXN029384,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN029384,2026-10-13,08:41:26,Debit,7260.7,UPI,Bank Transfer,Ahmedabad,Success
+Transactions,TXN013587,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN013587,2026-10-23,04:47:07,Debit,7425.46,UPI,ATM Withdrawal,Kochi,Success
+Transactions,TXN014009,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN014009,2026-09-09,20:15:49,Credit,10516.21,Card,Demo Online Store,Mumbai,Failed
+Transactions,TXN029238,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN029238,2026-03-22,13:42:17,Debit,8559.3,UPI,Bank Transfer,Coimbatore,Success
+Transactions,TXN012260,Invalid,Negative amount requires verification; ,ACC000202,,,,,,,,TXN012260,2026-07-01,13:25:56,Debit,-19118.59,Card,Demo Online Store,Nagpur,Success
+Transactions,TXN018404,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN018404,2026-01-15,00:08:53,Debit,18500.0,ATM,Demo Restaurant,Chennai,Failed
+Transactions,TXN022391,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN022391,2026-05-21,11:28:31,Debit,12500.0,ATM,Demo Clothing Store,Chennai,Success
+Transactions,TXN028437,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN028437,2026-09-01,04:16:33,Debit,5104.49,UPI,Demo Clothing Store,Mysuru,Success
+Transactions,TXN012597,Invalid,Invalid transaction_status; ,ACC000752,,,,,,,,TXN012597,2026-06-09,13:02:18,Debit,3519.06,UPI,Demo Supermarket,Belagavi,
+Transactions,TXN004257,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN004257,2026-07-14,16:15:40,Debit,7406.6,UPI,Demo Fuel Station,Mysuru,Success
+Transactions,TXN010508,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN010508,2026-09-03,12:17:59,Debit,9842.38,UPI,Demo Supermarket,Coimbatore,Success
+Transactions,TXN014308,Invalid,Negative amount requires verification; ,ACC000787,,,,,,,,TXN014308,2026-11-02,23:27:11,Debit,-2500.0,ATM,Demo Hospital,Ahmedabad,Success
+Transactions,TXN018124,Invalid,Invalid transaction_status; ,ACC000030,,,,,,,,TXN018124,2026-03-26,00:35:44,Credit,40625.53,IMPS,Bank Transfer,Kochi,
+Transactions,TXN022109,Incomplete,Missing account_id; ,,,,,,,,,TXN022109,2026-08-14,07:08:18,Debit,44202.48,IMPS,Demo Online Store,Mysuru,Success
+Transactions,TXN018171,Invalid,Negative amount requires verification; ,ACC000515,,,,,,,,TXN018171,2026-02-17,23:05:49,Debit,-7838.18,IMPS,Demo Electronics,Hyderabad,Success
+Transactions,TXN016008,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN016008,2026-03-24,11:00:35,Credit,6597.91,UPI,Demo Electronics,Coimbatore,Success
+Transactions,TXN016234,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN016234,2026-06-05,02:34:47,Credit,7122.89,UPI,Demo Online Store,Coimbatore,Success
+Transactions,TXN010106,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN010106,2026-09-10,01:48:54,Debit,826.46,UPI,Demo Fuel Station,Mumbai,Failed
+Transactions,TXN008769,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN008769,2026-03-31,12:30:57,Debit,7122.93,UPI,Demo Restaurant,Mysuru,Success
+Transactions,TXN022406,Invalid,Negative amount requires verification; ,ACC001053,,,,,,,,TXN022406,2026-04-18,22:47:47,Debit,-16000.0,ATM,Demo Online Store,Ahmedabad,Success
+Transactions,TXN020321,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN020321,2026-11-12,19:14:37,Credit,7549.81,UPI,Demo Online Store,Coimbatore,Failed
+Transactions,TXN020788,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN020788,2026-09-26,09:18:33,Debit,4692.9,UPI,Demo Supermarket,Mumbai,Success
+Transactions,TXN004526,Invalid,Negative amount requires verification; ,ACC000837,,,,,,,,TXN004526,2026-06-14,15:01:21,Debit,-9385.74,UPI,Demo Restaurant,Surat,Success
+Transactions,TXN005549,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN005549,2026-02-25,11:49:18,Debit,2876.63,UPI,Demo Clothing Store,Mumbai,Success
+Transactions,TXN001372,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN001372,2026-08-23,23:40:39,Credit,2724.1,UPI,Demo Fuel Station,Patna,Success
+Transactions,TXN009560,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN009560,2026-05-31,01:36:38,Credit,9693.78,Card,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN020212,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN020212,2026-06-05,00:56:40,Credit,19455.84,Card,Demo Restaurant,Chennai,Success
+Transactions,TXN029159,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN029159,2026-01-23,23:52:32,Debit,45334.18,NEFT,Bank Transfer,Kochi,Success
+Transactions,TXN004417,Invalid,Invalid transaction_type; ,ACC000258,,,,,,,,TXN004417,2026-05-20,20:41:18,,8097.12,UPI,Demo Restaurant,Ahmedabad,Success
+Transactions,TXN019877,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN019877,2026-04-27,19:53:08,Debit,21886.66,Card,Demo Online Store,Mumbai,Success
+Transactions,TXN006207,Invalid,Negative amount requires verification; ,ACC000783,,,,,,,,TXN006207,2026-04-13,08:20:56,Debit,-8500.0,ATM,Demo Pharmacy,Surat,Success
+Transactions,TXN018544,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN018544,2026-03-17,02:11:39,Debit,10507.3,Card,Demo Utility Services,Coimbatore,Success
+Transactions,TXN005909,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN005909,2026-06-13,15:27:36,Credit,8135.74,UPI,Demo Travel Agency,Hyderabad,Success
+Transactions,TXN018884,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN018884,2026-04-16,22:14:50,Debit,6782.29,Card,Bank Transfer,Kochi,Success
+Transactions,TXN018912,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN018912,2026-09-10,14:06:11,Debit,15000.0,ATM,Demo Hospital,Kochi,Success
+Transactions,TXN021233,Invalid,Negative amount requires verification; ,ACC000753,,,,,,,,TXN021233,2026-07-02,13:53:57,Debit,-708.08,UPI,Demo Utility Services,Surat,Success
+Transactions,TXN007242,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN007242,2026-11-06,21:34:21,Debit,9758.18,UPI,Demo Utility Services,Coimbatore,Success
+Transactions,TXN014119,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN014119,2026-06-19,00:14:02,Credit,2829.76,UPI,Demo Online Store,Coimbatore,Success
+Transactions,TXN000829,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN000829,2026-09-10,13:01:34,Debit,1487.32,UPI,ATM Withdrawal,Kochi,Success
+Transactions,TXN021819,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN021819,2026-08-24,10:38:56,Debit,16604.7,Card,Demo Online Store,Mumbai,Success
+Transactions,TXN004307,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN004307,2026-06-29,23:05:39,Debit,4419.95,UPI,Bank Transfer,Chennai,Success
+Transactions,TXN023303,Invalid,Invalid transaction_status; ,ACC000724,,,,,,,,TXN023303,2026-07-31,02:09:58,Debit,1354.34,UPI,Demo Online Store,Mysuru,
+Transactions,TXN011196,Incomplete,Missing account_id; ,,,,,,,,,TXN011196,2026-05-13,15:27:48,Credit,8019.71,UPI,Demo Hospital,Ahmedabad,Success
+Transactions,TXN022398,Incomplete,Missing transaction_amount; ,ACC000516,,,,,,,,TXN022398,2026-08-31,14:51:54,Debit,,UPI,Bank Transfer,Chennai,Success
+Transactions,TXN022864,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN022864,2026-11-28,14:31:31,Debit,3473.06,UPI,Demo Clothing Store,Thiruvananthapuram,Failed
+Transactions,TXN006435,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN006435,2026-02-16,15:27:34,Debit,7204.18,Card,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN009871,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN009871,2026-06-09,22:44:50,Debit,19000.0,ATM,Demo Clothing Store,Mysuru,Success
+Transactions,TXN019834,Invalid,Invalid transaction_type; ,ACC000947,,,,,,,,TXN019834,2026-02-17,12:34:16,,5500.0,ATM,Demo Restaurant,Hubballi,Success
+Transactions,TXN013268,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN013268,2026-10-17,06:05:53,Debit,500.0,ATM,Demo Fuel Station,Kochi,Success
+Transactions,TXN023685,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN023685,2026-01-24,09:15:01,Debit,20785.8,Card,Demo Restaurant,Mysuru,Success
+Transactions,TXN015354,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN015354,2026-07-22,07:14:09,Credit,7013.62,Card,Demo Restaurant,Kochi,Success
+Transactions,TXN014970,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN014970,2026-06-14,01:06:59,Debit,40557.82,NEFT,ATM Withdrawal,Mumbai,Success
+Transactions,TXN000467,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN000467,2026-11-28,10:27:57,Debit,3767.42,UPI,Demo Electronics,Kochi,Success
+Transactions,TXN028834,Invalid,Negative amount requires verification; ,ACC000817,,,,,,,,TXN028834,2026-02-09,07:14:54,Credit,-5713.89,UPI,Demo Pharmacy,Kochi,Success
+Transactions,TXN008648,Incomplete,Missing account_id; ,,,,,,,,,TXN008648,2026-04-15,19:29:58,Credit,1415.09,UPI,ATM Withdrawal,Nagpur,Success
+Transactions,TXN007748,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN007748,2026-08-21,16:43:29,Credit,36577.58,NEFT,Demo Pharmacy,Hyderabad,Success
+Transactions,TXN009406,Incomplete,Missing account_id; ,,,,,,,,,TXN009406,2026-05-05,04:27:41,Debit,3769.3,UPI,Demo Pharmacy,Nagpur,Success
+Transactions,TXN001723,Invalid,Invalid transaction_status; ,ACC001182,,,,,,,,TXN001723,2026-03-28,07:37:34,Credit,6000.0,ATM,Bank Transfer,Ahmedabad,
+Transactions,TXN023063,Incomplete,Missing account_id; ,,,,,,,,,TXN023063,2026-05-01,14:59:34,Debit,7036.1,UPI,ATM Withdrawal,Pune,Success
+Transactions,TXN016784,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN016784,2026-01-28,15:44:08,Credit,6380.03,UPI,Demo Restaurant,Mumbai,Success
+Transactions,TXN019408,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN019408,2026-09-23,00:07:33,Debit,7500.0,ATM,Demo Utility Services,Kochi,Success
+Transactions,TXN011671,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN011671,2026-10-29,17:52:28,Debit,282.64,UPI,Demo Supermarket,Kochi,Success
+Transactions,TXN011424,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN011424,2026-04-20,12:04:28,Debit,12598.18,IMPS,Demo Electronics,Mysuru,Failed
+Transactions,TXN012438,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN012438,2026-04-11,10:52:12,Credit,19000.0,ATM,Demo Restaurant,Coimbatore,Success
+Transactions,TXN016278,Invalid,Invalid transaction_status; ,ACC000447,,,,,,,,TXN016278,2026-08-06,20:38:41,Credit,744.26,UPI,Demo Utility Services,Delhi,
+Transactions,TXN007248,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN007248,2026-11-16,04:05:44,Debit,8231.46,Card,Demo Online Store,Belagavi,Success
+Transactions,TXN003166,Incomplete,Missing account_id; ,,,,,,,,,TXN003166,2026-10-20,19:19:52,Debit,9095.82,UPI,Demo Online Store,Ahmedabad,Success
+Transactions,TXN011628,Incomplete,Missing account_id; ,,,,,,,,,TXN011628,2026-09-21,08:34:32,Debit,22219.46,NEFT,Demo Electronics,Pune,Success
+Transactions,TXN028470,Invalid,Negative amount requires verification; ,ACC000555,,,,,,,,TXN028470,2026-10-05,04:24:08,Debit,-5000.0,ATM,Demo Restaurant,Mumbai,Success
+Transactions,TXN016593,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN016593,2026-03-24,06:19:37,Credit,12500.0,ATM,Demo Pharmacy,Mumbai,Success
+Transactions,TXN028229,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN028229,2026-02-04,18:48:44,Debit,2612.55,UPI,Demo Travel Agency,Coimbatore,Success
+Transactions,TXN014421,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN014421,2026-06-21,19:10:21,Debit,9874.71,Card,Demo Fuel Station,Mumbai,Success
+Transactions,TXN015183,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN015183,2026-04-16,22:34:20,Credit,1000.0,ATM,Demo Travel Agency,Coimbatore,Success
+Transactions,TXN027280,Invalid,Negative amount requires verification; ,ACC000535,,,,,,,,TXN027280,2026-02-24,06:12:38,Debit,-1859.86,UPI,Demo Pharmacy,Chennai,Success
+Transactions,TXN009724,Invalid,Invalid transaction_type; ,ACC001079,,,,,,,,TXN009724,2026-05-02,15:09:27,,4500.0,ATM,Demo Pharmacy,Mysuru,Success
+Transactions,TXN013283,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN013283,2026-09-13,16:04:09,Credit,6275.38,Card,Demo Fuel Station,Mysuru,Success
+Transactions,TXN008299,Invalid,Negative amount requires verification; ,ACC000357,,,,,,,,TXN008299,2026-11-14,03:51:56,Debit,-4622.93,UPI,Bank Transfer,Coimbatore,Success
+Transactions,TXN007357,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN007357,2026-01-11,05:58:30,Debit,19894.2,NEFT,Demo Travel Agency,Mumbai,Success
+Transactions,TXN006046,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN006046,2026-09-05,02:28:29,Debit,6500.0,ATM,Demo Restaurant,Chennai,Success
+Transactions,TXN027744,Invalid,Negative amount requires verification; ,ACC000279,,,,,,,,TXN027744,2026-02-13,01:46:58,Debit,-515.5,UPI,Demo Utility Services,Surat,Success
+Transactions,TXN014092,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN014092,2026-08-27,18:02:29,Debit,17343.89,Card,Bank Transfer,Kochi,Success
+Transactions,TXN013590,Invalid,Invalid transaction_status; ,ACC000011,,,,,,,,TXN013590,2026-04-05,10:09:27,Credit,3500.0,ATM,Demo Clothing Store,Hubballi,
+Transactions,TXN023448,Invalid,Negative amount requires verification; ,ACC000719,,,,,,,,TXN023448,2026-04-03,13:46:53,Debit,-7662.72,UPI,Demo Travel Agency,Kochi,Success
+Transactions,TXN000520,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN000520,2026-07-16,08:56:18,Debit,2311.19,UPI,Demo Clothing Store,Coimbatore,Success
+Transactions,TXN029304,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN029304,2026-02-21,08:56:49,Debit,27863.43,IMPS,Demo Online Store,Coimbatore,Success
+Transactions,TXN025443,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN025443,2026-08-31,12:41:51,Debit,15950.03,IMPS,Bank Transfer,Mumbai,Success
+Transactions,TXN016258,Incomplete,Missing transaction_amount; ,ACC000417,,,,,,,,TXN016258,2026-02-24,23:37:56,Debit,,UPI,Demo Supermarket,Chennai,Success
+Transactions,TXN018913,Invalid,Negative amount requires verification; ,ACC000915,,,,,,,,TXN018913,2026-08-11,07:56:54,Debit,-8732.83,UPI,Demo Utility Services,Mysuru,Success
+Transactions,TXN004114,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN004114,2026-08-15,01:08:36,Debit,41176.25,IMPS,Demo Hospital,Hyderabad,Success
+Transactions,TXN027728,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN027728,2026-08-08,12:16:37,Debit,619.02,UPI,Bank Transfer,Mumbai,Success
+Transactions,TXN013803,Incomplete,Missing transaction_amount; ,ACC000969,,,,,,,,TXN013803,2026-08-31,21:23:21,Credit,,UPI,Demo Supermarket,Ahmedabad,Success
+Transactions,TXN015269,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN015269,2026-03-20,02:02:02,Debit,8133.14,UPI,Demo Restaurant,Mysuru,Success
+Transactions,TXN011675,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN011675,2026-05-16,02:36:56,Debit,38270.3,IMPS,Demo Utility Services,Coimbatore,Success
+Transactions,TXN029580,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN029580,2026-11-22,05:01:10,Debit,70842.47,NEFT,Demo Online Store,Mumbai,Success
+Transactions,TXN010319,Invalid,Invalid transaction_type; ,ACC000259,,,,,,,,TXN010319,2026-09-25,18:56:03,,6540.66,UPI,Demo Supermarket,Hyderabad,Success
+Transactions,TXN007271,Invalid,Negative amount requires verification; ,ACC001096,,,,,,,,TXN007271,2026-08-25,01:36:59,Debit,-16000.0,ATM,Demo Travel Agency,Belagavi,Success
+Transactions,TXN001242,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN001242,2026-06-28,15:43:52,Debit,31257.47,IMPS,ATM Withdrawal,Mysuru,Success
+Transactions,TXN008269,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN008269,2026-03-18,06:20:12,Debit,30969.7,IMPS,Demo Hospital,Coimbatore,Success
+Transactions,TXN029135,Incomplete,Missing transaction_amount; ,ACC000257,,,,,,,,TXN029135,2026-04-13,18:55:31,Credit,,NEFT,Demo Online Store,Pune,Success
+Transactions,TXN023189,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN023189,2026-02-10,03:24:18,Debit,8949.51,UPI,Demo Online Store,Coimbatore,Success
+Transactions,TXN001223,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN001223,2026-07-06,03:36:06,Debit,61436.12,NEFT,Demo Supermarket,Coimbatore,Success
+Transactions,TXN016307,Incomplete,Missing account_id; ,,,,,,,,,TXN016307,2026-02-04,20:23:12,Debit,9381.29,UPI,Demo Fuel Station,Ahmedabad,Success
+Transactions,TXN003539,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN003539,2026-03-29,02:13:07,Debit,3361.44,Card,ATM Withdrawal,Hyderabad,Success
+Transactions,TXN004198,Incomplete,Missing account_id; ,,,,,,,,,TXN004198,2026-02-20,13:21:15,Debit,6951.41,Card,Demo Electronics,Kolkata,Success
+Transactions,TXN015838,Invalid,Negative amount requires verification; ,ACC000667,,,,,,,,TXN015838,2026-03-09,00:10:23,Credit,-26510.51,IMPS,Demo Online Store,Mysuru,Success
+Transactions,TXN001346,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN001346,2026-10-26,16:35:58,Credit,4525.54,UPI,Demo Clothing Store,Hubballi,Failed
+Transactions,TXN009845,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN009845,2026-04-30,21:21:50,Debit,58791.81,NEFT,Bank Transfer,Coimbatore,Success
+Transactions,TXN003935,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN003935,2026-07-10,13:08:45,Debit,5273.94,Card,Demo Hospital,Coimbatore,Success
+Transactions,TXN013731,Incomplete,Missing account_id; ,,,,,,,,,TXN013731,2026-10-11,11:52:55,Debit,17888.17,Card,Demo Travel Agency,Delhi,Success
+Transactions,TXN028889,Invalid,Negative amount requires verification; ,ACC000114,,,,,,,,TXN028889,2026-06-13,19:05:38,Debit,-8968.63,UPI,Demo Clothing Store,Jaipur,Success
+Transactions,TXN024683,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN024683,2026-07-21,18:57:58,Credit,7793.21,Card,Demo Pharmacy,Coimbatore,Success
+Transactions,TXN025613,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN025613,2026-04-04,02:33:29,Debit,48715.39,NEFT,Demo Supermarket,Coimbatore,Success
+Transactions,TXN029561,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN029561,2026-10-04,03:40:42,Credit,8000.0,ATM,Demo Electronics,Surat,Success
+Transactions,TXN023903,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN023903,2026-06-24,04:49:54,Debit,2009.8,UPI,Demo Restaurant,Nagpur,Success
+Transactions,TXN002272,Incomplete,Missing transaction_amount; ,ACC000912,,,,,,,,TXN002272,2026-08-25,08:51:14,Credit,,UPI,Demo Utility Services,Coimbatore,Failed
+Transactions,TXN016665,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN016665,2026-07-17,22:46:34,Credit,5412.85,UPI,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN008331,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN008331,2026-03-16,12:39:17,Debit,5816.75,UPI,Demo Online Store,Coimbatore,Success
+Transactions,TXN028963,Incomplete,Missing account_id; ,,,,,,,,,TXN028963,2026-05-20,21:28:03,Debit,2723.01,UPI,Demo Pharmacy,Mangaluru,Success
+Transactions,TXN011947,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN011947,2026-03-15,12:57:33,Debit,7350.15,UPI,Demo Online Store,Chennai,Success
+Transactions,TXN021706,Incomplete,Missing transaction_amount; ,ACC000921,,,,,,,,TXN021706,2026-11-10,15:39:28,Debit,,IMPS,Demo Clothing Store,Lucknow,Success
+Transactions,TXN017800,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN017800,2026-10-01,04:29:04,Debit,3868.07,UPI,ATM Withdrawal,Hyderabad,Failed
+Transactions,TXN021064,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN021064,2026-04-08,11:55:06,Credit,14299.53,Card,Demo Travel Agency,Kochi,Success
+Transactions,TXN010612,Incomplete,Missing transaction_amount; ,ACC000688,,,,,,,,TXN010612,2026-08-03,20:36:00,Debit,,ATM,Demo Restaurant,Pune,Failed
+Transactions,TXN029789,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN029789,2026-08-02,06:56:31,Debit,36725.5,IMPS,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN011851,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN011851,2026-01-15,18:08:37,Debit,4107.27,UPI,Demo Clothing Store,Hyderabad,Success
+Transactions,TXN028595,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN028595,2026-04-23,21:42:29,Credit,12586.59,Card,Demo Online Store,Coimbatore,Success
+Transactions,TXN008914,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN008914,2026-01-31,10:57:57,Credit,7500.0,ATM,Demo Online Store,Chennai,Success
+Transactions,TXN007122,Incomplete,Missing transaction_amount; ,ACC000684,,,,,,,,TXN007122,2026-01-07,10:03:21,Debit,,UPI,Demo Online Store,Jaipur,Success
+Transactions,TXN010114,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN010114,2026-05-02,04:30:22,Credit,7825.73,UPI,Demo Fuel Station,Nagpur,Success
+Transactions,TXN029077,Invalid,Invalid transaction_type; ,ACC000402,,,,,,,,TXN029077,2026-02-19,00:33:37,,64.21,UPI,Demo Clothing Store,Lucknow,Success
+Transactions,TXN010574,Invalid,Invalid transaction_status; ,ACC000413,,,,,,,,TXN010574,2026-08-23,01:52:02,Debit,20850.14,Card,Demo Electronics,Ahmedabad,
+Transactions,TXN024514,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN024514,2026-06-04,21:56:28,Debit,21511.15,Card,Demo Hospital,Mumbai,Failed
+Transactions,TXN023508,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN023508,2026-03-23,21:01:17,Debit,9351.11,UPI,Demo Pharmacy,Chennai,Failed
+Transactions,TXN023457,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN023457,2026-08-08,00:53:36,Debit,11540.49,Card,Demo Hospital,Coimbatore,Success
+Transactions,TXN027590,Incomplete,Missing transaction_amount; ,ACC000516,,,,,,,,TXN027590,2026-04-25,15:01:18,Debit,,IMPS,Demo Travel Agency,Chennai,Success
+Transactions,TXN016621,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN016621,2026-05-23,20:26:15,Debit,6295.56,Card,Demo Hospital,Kochi,Success
+Transactions,TXN006321,Incomplete,Missing account_id; ,,,,,,,,,TXN006321,2026-04-04,02:49:39,Credit,647.72,UPI,Demo Electronics,Delhi,Success
+Transactions,TXN012286,Invalid,Negative amount requires verification; ,ACC000882,,,,,,,,TXN012286,2026-05-10,05:33:55,Credit,-9521.17,UPI,Demo Fuel Station,Bengaluru,Success
+Transactions,TXN020868,Invalid,Invalid transaction_type; ,ACC000793,,,,,,,,TXN020868,2026-11-03,14:45:58,,5547.44,UPI,Demo Online Store,Mysuru,Success
+Transactions,TXN013618,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN013618,2026-11-26,08:59:31,Credit,9627.31,UPI,Demo Online Store,Coimbatore,Success
+Transactions,TXN008621,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN008621,2026-07-22,15:41:47,Debit,3485.89,UPI,Demo Fuel Station,Mumbai,Success
+Transactions,TXN025545,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN025545,2026-01-23,15:14:41,Debit,338.89,UPI,Bank Transfer,Hyderabad,Success
+Transactions,TXN021186,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN021186,2026-06-05,04:43:20,Credit,5775.45,UPI,Bank Transfer,Chennai,Success
+Transactions,TXN024568,Invalid,Invalid transaction_status; ,ACC000253,,,,,,,,TXN024568,2026-06-28,13:45:36,Credit,5000.0,ATM,ATM Withdrawal,Kolkata,
+Transactions,TXN007817,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN007817,2026-02-07,20:29:47,Credit,6532.9,UPI,Demo Utility Services,Mysuru,Failed
+Transactions,TXN023769,Invalid,Invalid transaction_status; ,ACC000026,,,,,,,,TXN023769,2026-04-20,19:30:38,Debit,2500.0,ATM,Demo Hospital,Ahmedabad,
+Transactions,TXN006168,Invalid,Invalid transaction_type; ,ACC000891,,,,,,,,TXN006168,2026-06-20,03:53:43,,6358.82,IMPS,Demo Pharmacy,Chennai,Success
+Transactions,TXN028259,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN028259,2026-07-02,22:03:09,Debit,4912.69,Card,Demo Travel Agency,Coimbatore,Success
+Transactions,TXN007771,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN007771,2026-07-30,21:25:36,Credit,2251.26,UPI,Demo Fuel Station,Kochi,Success
+Transactions,TXN018437,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN018437,2026-10-22,00:22:19,Debit,8000.0,ATM,Demo Hospital,Hyderabad,Success
+Transactions,TXN022187,Invalid,Negative amount requires verification; ,ACC000168,,,,,,,,TXN022187,2026-05-09,00:10:33,Debit,-8763.53,Card,Demo Electronics,Lucknow,Success
+Transactions,TXN006458,Incomplete,Missing transaction_amount; ,ACC000774,,,,,,,,TXN006458,2026-01-15,09:24:01,Debit,,ATM,ATM Withdrawal,Thiruvananthapuram,Success
+Transactions,TXN013446,Invalid,Invalid transaction_status; ,ACC000802,,,,,,,,TXN013446,2026-02-27,03:35:21,Debit,56575.49,NEFT,Demo Pharmacy,Belagavi,
+Transactions,TXN012139,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN012139,2026-11-01,05:58:30,Debit,9388.02,UPI,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN025609,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN025609,2026-05-21,18:01:59,Debit,21019.72,Card,Demo Utility Services,Hyderabad,Success
+Transactions,TXN004724,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN004724,2026-10-22,01:41:24,Credit,27410.46,NEFT,Demo Online Store,Chennai,Success
+Transactions,TXN006267,Incomplete,Missing transaction_amount; ,ACC000925,,,,,,,,TXN006267,2026-02-13,02:23:58,Credit,,UPI,Demo Electronics,Thiruvananthapuram,Success
+Transactions,TXN028913,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN028913,2026-06-22,05:58:07,Debit,13618.57,Card,Demo Online Store,Hyderabad,Success
+Transactions,TXN022538,Incomplete,Missing account_id; ,,,,,,,,,TXN022538,2026-09-13,00:00:44,Debit,13471.31,Card,Demo Online Store,Chennai,Success
+Transactions,TXN021147,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN021147,2026-08-15,08:36:09,Debit,2500.0,ATM,Demo Utility Services,Kochi,Success
+Transactions,TXN004238,Incomplete,Missing account_id; ,,,,,,,,,TXN004238,2026-10-12,18:26:16,Debit,49592.47,IMPS,Demo Restaurant,Kolkata,Success
+Transactions,TXN008747,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN008747,2026-06-24,00:55:38,Debit,16500.0,ATM,Demo Utility Services,Mysuru,Success
+Transactions,TXN006097,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN006097,2026-08-01,08:26:56,Credit,17500.0,ATM,Demo Supermarket,Coimbatore,Failed
+Transactions,TXN012623,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN012623,2026-11-23,14:15:59,Credit,2268.74,UPI,Demo Online Store,Coimbatore,Success
+Transactions,TXN008633,Invalid,Negative amount requires verification; ,ACC000548,,,,,,,,TXN008633,2026-05-05,03:45:39,Debit,-7487.24,UPI,Demo Fuel Station,Patna,Success
+Transactions,TXN005197,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN005197,2026-08-05,17:38:13,Credit,9645.45,UPI,Demo Supermarket,Mumbai,Success
+Transactions,TXN021708,Incomplete,Missing account_id; ,,,,,,,,,TXN021708,2026-07-04,01:34:21,Debit,6612.35,UPI,Demo Travel Agency,Surat,Success
+Transactions,TXN015978,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN015978,2026-10-20,02:00:42,Debit,315.11,UPI,Bank Transfer,Nagpur,Success
+Transactions,TXN011518,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN011518,2026-02-06,01:09:30,Debit,4102.41,UPI,Demo Fuel Station,Coimbatore,Success
+Transactions,TXN012444,Incomplete,Missing account_id; ,,,,,,,,,TXN012444,2026-09-22,18:34:38,Debit,16997.59,Card,Demo Supermarket,Kochi,Success
+Transactions,TXN021822,Incomplete,Missing transaction_amount; ,ACC000841,,,,,,,,TXN021822,2026-05-20,01:56:57,Debit,,UPI,ATM Withdrawal,Mangaluru,Success
+Transactions,TXN000991,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN000991,2026-09-30,23:56:25,Debit,482.47,UPI,Demo Online Store,Kochi,Success
+Transactions,TXN022452,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN022452,2026-10-31,20:12:16,Credit,22938.85,Card,Demo Supermarket,Coimbatore,Success
+Transactions,TXN020580,Invalid,Invalid transaction_status; ,ACC000060,,,,,,,,TXN020580,2026-01-14,21:14:52,Debit,8037.11,UPI,Demo Travel Agency,Delhi,
+Transactions,TXN028046,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN028046,2026-09-25,02:09:00,Debit,1327.86,UPI,Demo Restaurant,Coimbatore,Success
+Transactions,TXN019294,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN019294,2026-05-26,09:46:29,Credit,4615.4,UPI,ATM Withdrawal,Mysuru,Success
+Transactions,TXN019021,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN019021,2026-11-16,17:04:49,Debit,20000.0,ATM,Demo Clothing Store,Hyderabad,Success
+Transactions,TXN012823,Invalid,Invalid transaction_type; ,ACC001168,,,,,,,,TXN012823,2026-08-04,21:21:28,,6125.94,UPI,Demo Supermarket,Hubballi,Success
+Transactions,TXN015438,Incomplete,Missing transaction_amount; ,ACC000063,,,,,,,,TXN015438,2026-08-10,00:18:18,Debit,,UPI,Demo Clothing Store,Thiruvananthapuram,Success
+Transactions,TXN004747,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN004747,2026-09-07,03:53:26,Debit,20070.11,Card,Demo Utility Services,Mysuru,Success
+Transactions,TXN027276,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN027276,2026-07-08,10:00:24,Debit,8330.76,NEFT,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN025974,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN025974,2026-07-20,10:45:58,Debit,354.92,UPI,Demo Clothing Store,Chennai,Success
+Transactions,TXN006930,Incomplete,Missing account_id; ,,,,,,,,,TXN006930,2026-04-20,20:33:34,Debit,20661.96,Card,Demo Utility Services,Patna,Success
+Transactions,TXN014634,Invalid,Negative amount requires verification; ,ACC001165,,,,,,,,TXN014634,2026-04-13,06:06:18,Debit,-404.82,UPI,Demo Pharmacy,Kochi,Failed
+Transactions,TXN014416,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN014416,2026-01-07,04:36:44,Credit,9484.36,UPI,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN010731,Invalid,Invalid transaction_type; ,ACC000904,,,,,,,,TXN010731,2026-10-14,08:36:07,,23075.94,Card,Bank Transfer,Jaipur,Success
+Transactions,TXN027541,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN027541,2026-03-23,15:35:07,Debit,8906.91,Card,Demo Supermarket,Hyderabad,Success
+Transactions,TXN018282,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN018282,2026-03-14,07:45:01,Debit,26055.55,NEFT,Bank Transfer,Mumbai,Success
+Transactions,TXN020189,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN020189,2026-08-05,06:22:47,Debit,15538.88,Card,Demo Electronics,Coimbatore,Success
+Transactions,TXN023057,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN023057,2026-08-26,09:10:03,Credit,3515.39,UPI,ATM Withdrawal,Mumbai,Success
+Transactions,TXN005790,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN005790,2026-01-24,02:39:54,Debit,3259.52,Card,Bank Transfer,Coimbatore,Success
+Transactions,TXN002979,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN002979,2026-05-12,21:18:15,Debit,9649.59,IMPS,Demo Hospital,Kochi,Success
+Transactions,TXN000428,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN000428,2026-03-02,05:02:58,Credit,36679.35,IMPS,Demo Clothing Store,Coimbatore,Success
+Transactions,TXN019499,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN019499,2026-01-28,15:25:13,Debit,5476.37,UPI,Bank Transfer,Hyderabad,Success
+Transactions,TXN025728,Invalid,Negative amount requires verification; ,ACC000442,,,,,,,,TXN025728,2026-07-09,15:39:12,Debit,-2079.32,UPI,Demo Restaurant,Hubballi,Success
+Transactions,TXN019955,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN019955,2026-08-10,12:24:55,Credit,14355.98,IMPS,Demo Supermarket,Hyderabad,Success
+Transactions,TXN012005,Invalid,Negative amount requires verification; ,ACC000566,,,,,,,,TXN012005,2026-03-11,15:05:03,Debit,-8678.09,IMPS,Demo Hospital,Kolkata,Success
+Transactions,TXN006619,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN006619,2026-09-14,03:12:31,Debit,45284.26,IMPS,Demo Travel Agency,Chennai,Success
+Transactions,TXN022628,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN022628,2026-04-04,18:39:12,Debit,5619.62,UPI,Demo Clothing Store,Chennai,Success
+Transactions,TXN019837,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN019837,2026-11-12,09:50:36,Debit,14500.0,ATM,Demo Pharmacy,Mysuru,Success
+Transactions,TXN013114,Invalid,Invalid transaction_type; ,ACC000149,,,,,,,,TXN013114,2026-11-01,01:05:37,,7754.86,UPI,Demo Supermarket,Surat,Success
+Transactions,TXN009835,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN009835,2026-07-10,10:33:56,Debit,4535.57,UPI,Demo Fuel Station,Delhi,Success
+Transactions,TXN018807,Incomplete,Missing account_id; ,,,,,,,,,TXN018807,2026-09-13,18:26:15,Debit,23600.48,Card,Demo Supermarket,Delhi,Success
+Transactions,TXN005168,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN005168,2026-10-07,02:44:03,Debit,12105.56,IMPS,Demo Travel Agency,Mysuru,Success
+Transactions,TXN007379,Invalid,Negative amount requires verification; ,ACC000426,,,,,,,,TXN007379,2026-06-17,15:17:02,Credit,-4655.44,UPI,Demo Clothing Store,Belagavi,Success
+Transactions,TXN010539,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN010539,2026-09-02,21:56:21,Debit,8762.25,Card,Demo Pharmacy,Hyderabad,Success
+Transactions,TXN007599,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN007599,2026-04-01,23:10:36,Debit,4116.15,Card,Demo Fuel Station,Mysuru,Success
+Transactions,TXN014770,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN014770,2026-08-31,12:53:56,Debit,19816.5,Card,Demo Supermarket,Mysuru,Success
+Transactions,TXN017277,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN017277,2026-09-05,04:17:44,Debit,2838.51,UPI,Bank Transfer,Coimbatore,Success
+Transactions,TXN020895,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN020895,2026-04-24,06:10:15,Debit,16500.0,ATM,Demo Utility Services,Mumbai,Success
+Transactions,TXN006652,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN006652,2026-11-16,15:54:37,Credit,12000.0,ATM,Demo Pharmacy,Mysuru,Success
+Transactions,TXN002757,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN002757,2026-03-26,20:02:12,Debit,65473.8,NEFT,Bank Transfer,Coimbatore,Success
+Transactions,TXN016113,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN016113,2026-05-26,12:35:55,Credit,18703.64,IMPS,Demo Supermarket,Mysuru,Success
+Transactions,TXN017258,Invalid,Negative amount requires verification; ,ACC000820,,,,,,,,TXN017258,2026-04-19,14:17:43,Debit,-18480.47,NEFT,Demo Pharmacy,Jaipur,Success
+Transactions,TXN013090,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN013090,2026-03-26,04:08:38,Debit,2678.76,Card,Demo Restaurant,Mumbai,Success
+Transactions,TXN021621,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN021621,2026-10-02,10:07:28,Debit,16000.0,ATM,Demo Fuel Station,Coimbatore,Success
+Transactions,TXN016935,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN016935,2026-02-16,06:41:42,Debit,4462.18,UPI,Demo Restaurant,Delhi,Success
+Transactions,TXN020875,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN020875,2026-04-16,09:31:49,Debit,1111.41,UPI,Demo Travel Agency,Chennai,Success
+Transactions,TXN016743,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN016743,2026-10-12,03:31:45,Credit,6351.7,IMPS,Bank Transfer,Chennai,Success
+Transactions,TXN020635,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN020635,2026-02-23,12:55:36,Debit,36686.28,NEFT,Demo Electronics,Coimbatore,Failed
+Transactions,TXN007870,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN007870,2026-04-18,01:43:16,Debit,7810.47,UPI,Demo Utility Services,Kochi,Success
+Transactions,TXN013307,Invalid,Invalid transaction_type; ,ACC000511,,,,,,,,TXN013307,2026-11-07,13:57:10,,10000.0,ATM,Bank Transfer,Surat,Failed
+Transactions,TXN018303,Invalid,Negative amount requires verification; ,ACC000375,,,,,,,,TXN018303,2026-04-14,04:52:29,Debit,-3991.05,UPI,Demo Clothing Store,Hyderabad,Success
+Transactions,TXN015154,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN015154,2026-11-22,03:38:32,Debit,8949.92,UPI,Demo Supermarket,Kochi,Success
+Transactions,TXN025703,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN025703,2026-10-13,07:48:20,Debit,3552.99,NEFT,Demo Online Store,Mumbai,Success
+Transactions,TXN005580,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN005580,2026-01-01,08:09:33,Debit,8870.85,UPI,Demo Fuel Station,Coimbatore,Pending
+Transactions,TXN011911,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN011911,2026-03-31,23:32:58,Credit,14517.24,Card,Demo Travel Agency,Coimbatore,Success
+Transactions,TXN012447,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN012447,2026-02-08,22:15:07,Debit,6211.52,UPI,Demo Clothing Store,Coimbatore,Pending
+Transactions,TXN024883,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN024883,2026-03-03,17:54:17,Credit,29535.59,IMPS,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN014346,Invalid,Invalid transaction_type; ,ACC000521,,,,,,,,TXN014346,2026-03-31,17:19:44,,9103.89,UPI,Demo Fuel Station,Mumbai,Success
+Transactions,TXN027703,Invalid,Invalid transaction_type; ,ACC000472,,,,,,,,TXN027703,2026-08-21,19:20:46,,8054.27,UPI,Demo Fuel Station,Ahmedabad,Success
+Transactions,TXN002786,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN002786,2026-05-24,10:06:02,Debit,471.52,UPI,ATM Withdrawal,Delhi,Success
+Transactions,TXN024454,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN024454,2026-10-16,13:57:08,Credit,9443.18,Card,Demo Supermarket,Kochi,Success
+Transactions,TXN003558,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN003558,2026-01-14,08:20:59,Debit,18000.0,ATM,Demo Travel Agency,Coimbatore,Success
+Transactions,TXN001408,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN001408,2026-07-21,12:55:01,Debit,7529.96,UPI,Demo Electronics,Mysuru,Success
+Transactions,TXN024461,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN024461,2026-10-25,12:43:26,Credit,5457.53,UPI,Demo Restaurant,Chennai,Success
+Transactions,TXN024854,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN024854,2026-10-04,18:37:40,Credit,9480.07,UPI,ATM Withdrawal,Kochi,Success
+Transactions,TXN013257,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN013257,2026-01-20,02:09:05,Debit,7471.08,UPI,Demo Clothing Store,Mysuru,Success
+Transactions,TXN013570,Invalid,Invalid transaction_status; ,ACC001141,,,,,,,,TXN013570,2026-06-05,03:05:16,Credit,1679.28,UPI,Demo Utility Services,Chennai,
+Transactions,TXN029886,Incomplete,Missing transaction_amount; ,ACC000989,,,,,,,,TXN029886,2026-05-10,09:45:51,Debit,,UPI,Demo Clothing Store,Patna,Success
+Transactions,TXN021342,Incomplete,Missing account_id; ,,,,,,,,,TXN021342,2026-10-24,04:42:19,Debit,14000.0,ATM,Bank Transfer,Hubballi,Success
+Transactions,TXN022555,Invalid,Invalid transaction_status; ,ACC000539,,,,,,,,TXN022555,2026-10-18,01:41:18,Credit,1630.34,UPI,Demo Travel Agency,Patna,
+Transactions,TXN027827,Invalid,Negative amount requires verification; ,ACC000352,,,,,,,,TXN027827,2026-08-16,12:21:58,Credit,-37386.58,IMPS,Demo Electronics,Bengaluru,Success
+Transactions,TXN021696,Incomplete,Missing transaction_amount; ,ACC000948,,,,,,,,TXN021696,2026-07-08,03:01:03,Debit,,UPI,Demo Pharmacy,Mangaluru,Success
+Transactions,TXN022879,Invalid,Invalid transaction_type; ,ACC001152,,,,,,,,TXN022879,2026-02-02,02:06:05,,17330.31,Card,Demo Utility Services,Hubballi,Success
+Transactions,TXN028301,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN028301,2026-10-24,02:21:46,Debit,10948.85,Card,Demo Online Store,Kochi,Success
+Transactions,TXN028473,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN028473,2026-09-16,09:21:55,Debit,3716.29,UPI,Demo Hospital,Kochi,Success
+Transactions,TXN023749,Incomplete,Missing account_id; ,,,,,,,,,TXN023749,2026-04-07,14:14:33,Credit,6500.0,ATM,Demo Electronics,Ahmedabad,Success
+Transactions,TXN017797,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN017797,2026-02-21,10:47:29,Debit,3763.47,UPI,Demo Electronics,Kochi,Success
+Transactions,TXN005418,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN005418,2026-08-25,10:59:56,Debit,30577.57,IMPS,ATM Withdrawal,Mysuru,Success
+Transactions,TXN026365,Invalid,Negative amount requires verification; ,ACC000746,,,,,,,,TXN026365,2026-01-10,11:49:48,Credit,-8342.69,UPI,Bank Transfer,Hyderabad,Success
+Transactions,TXN001883,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN001883,2026-04-12,09:14:54,Credit,5418.21,UPI,Demo Restaurant,Chennai,Success
+Transactions,TXN020901,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN020901,2026-04-14,23:04:35,Debit,1056.38,UPI,Demo Supermarket,Coimbatore,Success
+Transactions,TXN021616,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN021616,2026-06-14,07:21:27,Debit,6161.73,UPI,Demo Hospital,Chennai,Success
+Transactions,TXN007775,Incomplete,Missing account_id; ,,,,,,,,,TXN007775,2026-03-09,13:05:26,Debit,62603.93,NEFT,Demo Online Store,Thiruvananthapuram,Success
+Transactions,TXN010531,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN010531,2026-07-12,03:04:26,Credit,1319.6,UPI,Demo Travel Agency,Chennai,Success
+Transactions,TXN020956,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN020956,2026-02-28,18:30:04,Credit,4383.05,UPI,Demo Utility Services,Hyderabad,Success
+Transactions,TXN020516,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN020516,2026-03-12,21:53:23,Credit,12126.24,Card,Demo Pharmacy,Coimbatore,Success
+Transactions,TXN021890,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN021890,2026-01-01,18:48:05,Debit,809.02,UPI,Demo Electronics,Mysuru,Success
+Transactions,TXN001095,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN001095,2026-04-15,16:56:03,Debit,12000.0,ATM,Demo Supermarket,Mumbai,Success
+Transactions,TXN018149,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN018149,2026-04-06,08:17:15,Debit,5579.87,UPI,Demo Hospital,Mumbai,Success
+Transactions,TXN020451,Invalid,Negative amount requires verification; ,ACC000270,,,,,,,,TXN020451,2026-01-18,02:09:12,Credit,-9223.2,Card,Demo Fuel Station,Surat,Success
+Transactions,TXN022650,Invalid,Invalid transaction_status; ,ACC000202,,,,,,,,TXN022650,2026-09-15,13:41:35,Debit,31442.32,NEFT,Demo Travel Agency,Nagpur,
+Transactions,TXN006846,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN006846,2026-06-19,13:39:21,Debit,18500.0,ATM,Demo Utility Services,Coimbatore,Success
+Transactions,TXN010989,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN010989,2026-01-14,04:09:02,Debit,3450.27,UPI,Bank Transfer,Jaipur,Success
+Transactions,TXN001962,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN001962,2026-02-16,12:47:09,Credit,41055.97,IMPS,Bank Transfer,Mumbai,Success
+Transactions,TXN017271,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN017271,2026-04-25,18:50:14,Credit,1113.79,UPI,Demo Utility Services,Mumbai,Success
+Transactions,TXN018381,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN018381,2026-03-07,06:15:46,Debit,7781.42,NEFT,Demo Hospital,Thiruvananthapuram,Success
+Transactions,TXN019943,Invalid,Negative amount requires verification; ,ACC000855,,,,,,,,TXN019943,2026-02-22,13:26:54,Debit,-4108.11,NEFT,Demo Pharmacy,Chennai,Success
+Transactions,TXN016733,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN016733,2026-10-18,21:22:46,Credit,6006.45,UPI,Demo Hospital,Mysuru,Success
+Transactions,TXN004332,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN004332,2026-03-28,05:00:47,Debit,72613.88,NEFT,ATM Withdrawal,Mumbai,Success
+Transactions,TXN013007,Invalid,Negative amount requires verification; ,ACC001120,,,,,,,,TXN013007,2026-10-06,08:05:55,Debit,-5434.64,UPI,Demo Pharmacy,Kolkata,Failed
+Transactions,TXN014672,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN014672,2026-02-03,08:34:38,Debit,1680.61,UPI,Bank Transfer,Mumbai,Success
+Transactions,TXN012208,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN012208,2026-05-26,15:00:08,Debit,13500.0,ATM,Demo Fuel Station,Coimbatore,Success
+Transactions,TXN020286,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN020286,2026-09-21,19:42:55,Credit,4614.46,UPI,Demo Travel Agency,Kochi,Success
+Transactions,TXN015254,Invalid,Invalid transaction_type; ,ACC000594,,,,,,,,TXN015254,2026-11-28,01:27:27,,8900.63,UPI,Demo Restaurant,Kolkata,Success
+Transactions,TXN010809,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN010809,2026-05-16,13:37:30,Debit,19352.55,Card,Demo Utility Services,Belagavi,Success
+Transactions,TXN008113,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN008113,2026-09-26,21:46:56,Debit,17426.39,Card,ATM Withdrawal,Mumbai,Success
+Transactions,TXN024619,Incomplete,Missing account_id; ,,,,,,,,,TXN024619,2026-03-29,02:26:38,Credit,11000.0,ATM,Demo Hospital,Mumbai,Success
+Transactions,TXN005635,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN005635,2026-06-09,23:47:24,Debit,62213.88,NEFT,Demo Fuel Station,Coimbatore,Success
+Transactions,TXN015515,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN015515,2026-11-05,01:26:04,Debit,2185.63,UPI,Demo Clothing Store,Coimbatore,Success
+Transactions,TXN014825,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN014825,2026-10-15,16:36:11,Debit,42824.07,IMPS,Demo Pharmacy,Coimbatore,Success
+Transactions,TXN022795,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN022795,2026-01-18,01:09:21,Credit,20000.0,ATM,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN018972,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN018972,2026-04-06,05:07:12,Debit,16000.0,ATM,Bank Transfer,Coimbatore,Success
+Transactions,TXN022336,Incomplete,Missing account_id; ,,,,,,,,,TXN022336,2026-09-24,09:15:31,Credit,71342.72,NEFT,Demo Electronics,Kochi,Success
+Transactions,TXN017080,Incomplete,Missing account_id; ,,,,,,,,,TXN017080,2026-02-10,04:43:13,Credit,1585.08,UPI,ATM Withdrawal,Kolkata,Success
+Transactions,TXN015907,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN015907,2026-04-16,08:59:31,Debit,5000.0,ATM,Demo Pharmacy,Coimbatore,Success
+Transactions,TXN020022,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN020022,2026-03-16,12:19:00,Debit,6356.49,Card,Demo Pharmacy,Mysuru,Success
+Transactions,TXN003936,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN003936,2026-10-28,09:53:45,Debit,1701.61,Card,Demo Travel Agency,Chennai,Success
+Transactions,TXN018331,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN018331,2026-04-19,16:32:20,Credit,23853.28,Card,Demo Pharmacy,Kochi,Success
+Transactions,TXN003631,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN003631,2026-02-16,23:47:54,Debit,9314.9,UPI,Demo Fuel Station,Coimbatore,Success
+Transactions,TXN015997,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN015997,2026-01-23,08:03:17,Debit,6362.59,UPI,Demo Restaurant,Mumbai,Success
+Transactions,TXN016767,Incomplete,Missing transaction_amount; ,ACC000044,,,,,,,,TXN016767,2026-10-02,08:10:01,Debit,,UPI,Demo Online Store,Kochi,Success
+Transactions,TXN025834,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN025834,2026-06-02,04:15:16,Debit,12380.05,Card,Demo Travel Agency,Mumbai,Success
+Transactions,TXN012498,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN012498,2026-08-24,21:20:19,Debit,3286.01,UPI,Demo Clothing Store,Coimbatore,Success
+Transactions,TXN027112,Invalid,Negative amount requires verification; ,ACC000066,,,,,,,,TXN027112,2026-10-28,08:17:28,Debit,-11000.0,ATM,Demo Online Store,Jaipur,Success
+Transactions,TXN022761,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN022761,2026-08-24,08:42:26,Debit,42248.77,NEFT,Demo Utility Services,Kochi,Success
+Transactions,TXN027395,Invalid,Negative amount requires verification; ,ACC000752,,,,,,,,TXN027395,2026-01-24,05:25:08,Credit,-23080.08,Card,Demo Clothing Store,Belagavi,Success
+Transactions,TXN029310,Invalid,Invalid transaction_status; ,ACC000743,,,,,,,,TXN029310,2026-04-20,20:10:50,Debit,8727.29,Card,Demo Supermarket,Thiruvananthapuram,
+Transactions,TXN016911,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN016911,2026-04-12,11:02:07,Credit,24975.34,Card,Demo Online Store,Mumbai,Success
+Transactions,TXN017372,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN017372,2026-01-30,20:52:49,Debit,8452.65,UPI,Demo Restaurant,Chennai,Pending
+Transactions,TXN017916,Invalid,Negative amount requires verification; ,ACC000906,,,,,,,,TXN017916,2026-01-10,08:56:20,Debit,-7767.46,IMPS,Bank Transfer,Mumbai,Failed
+Transactions,TXN012131,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN012131,2026-09-23,10:26:23,Debit,23093.67,Card,Bank Transfer,Coimbatore,Success
+Transactions,TXN008180,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN008180,2026-10-21,21:45:27,Debit,6506.8,UPI,Demo Restaurant,Mysuru,Success
+Transactions,TXN000588,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN000588,2026-03-29,18:44:51,Debit,2849.03,UPI,Demo Clothing Store,Hyderabad,Success
+Transactions,TXN013270,Invalid,Invalid transaction_type; ,ACC000084,,,,,,,,TXN013270,2026-06-28,03:02:21,,13871.9,Card,Demo Travel Agency,Hyderabad,Success
+Transactions,TXN018811,Invalid,Invalid transaction_status; ,ACC000420,,,,,,,,TXN018811,2026-07-07,22:24:01,Debit,12786.35,NEFT,Demo Clothing Store,Kochi,
+Transactions,TXN022670,Invalid,Invalid transaction_type; ,ACC000648,,,,,,,,TXN022670,2026-11-13,04:26:52,,6900.01,UPI,Demo Restaurant,Lucknow,Success
+Transactions,TXN026976,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN026976,2026-04-09,18:50:26,Debit,13000.0,ATM,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN008707,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN008707,2026-11-21,02:31:55,Debit,18500.0,ATM,ATM Withdrawal,Mumbai,Success
+Transactions,TXN003755,Invalid,Negative amount requires verification; ,ACC001116,,,,,,,,TXN003755,2026-11-22,07:47:48,Debit,-34493.6,NEFT,Demo Electronics,Ahmedabad,Success
+Transactions,TXN011436,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN011436,2026-09-21,05:06:03,Credit,3073.35,UPI,Demo Electronics,Coimbatore,Failed
+Transactions,TXN017154,Incomplete,Missing account_id; ,,,,,,,,,TXN017154,2026-09-11,14:51:48,Debit,4803.09,UPI,Demo Electronics,Mysuru,Success
+Transactions,TXN018632,Incomplete,Missing transaction_amount; ,ACC000552,,,,,,,,TXN018632,2026-02-09,08:00:56,Debit,,UPI,Demo Restaurant,Hyderabad,Success
+Transactions,TXN000164,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN000164,2026-11-29,11:48:45,Debit,2916.86,UPI,Demo Electronics,Mumbai,Success
+Transactions,TXN025477,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN025477,2026-02-13,08:42:40,Debit,37929.91,NEFT,Demo Online Store,Hyderabad,Success
+Transactions,TXN004482,Invalid,Invalid transaction_status; ,ACC000967,,,,,,,,TXN004482,2026-04-07,19:09:41,Debit,18500.0,ATM,Demo Online Store,Bengaluru,
+Transactions,TXN009075,Invalid,Account reference missing or invalid; ,ACC001199,,,,,,,,TXN009075,2026-03-01,01:57:31,Debit,3369.88,UPI,Demo Online Store,Coimbatore,Failed
+Transactions,TXN019523,Incomplete,Missing transaction_amount; ,ACC000671,,,,,,,,TXN019523,2026-02-24,08:24:28,Debit,,Card,Demo Online Store,Patna,Success
+Transactions,TXN010755,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN010755,2026-02-09,11:33:53,Debit,4933.46,UPI,Demo Supermarket,Chennai,Success
+Transactions,TXN010757,Incomplete,Missing account_id; ,,,,,,,,,TXN010757,2026-01-03,19:23:11,Debit,9847.15,UPI,Demo Fuel Station,Delhi,Success
+Transactions,TXN017728,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN017728,2026-10-02,22:46:51,Credit,6698.43,UPI,Demo Online Store,Kochi,Success
+Transactions,TXN023712,Incomplete,Missing transaction_amount; ,ACC000590,,,,,,,,TXN023712,2026-02-04,23:40:59,Debit,,Card,Demo Travel Agency,Patna,Success
+Transactions,TXN015223,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN015223,2026-04-04,11:08:19,Debit,2845.0,UPI,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN021928,Invalid,Account reference missing or invalid; ,ACC001198,,,,,,,,TXN021928,2026-04-03,22:23:14,Debit,11237.09,IMPS,Bank Transfer,Coimbatore,Failed
+Transactions,TXN024364,Incomplete,Missing account_id; ,,,,,,,,,TXN024364,2026-09-12,22:26:03,Debit,8000.0,ATM,Demo Travel Agency,Pune,Success
+Transactions,TXN010434,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN010434,2026-03-19,05:10:17,Debit,24489.8,Card,Demo Electronics,Patna,Failed
+Transactions,TXN029283,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN029283,2026-11-03,09:51:09,Debit,19778.21,Card,Demo Electronics,Kochi,Success
+Transactions,TXN009904,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN009904,2026-09-02,09:42:55,Credit,15500.0,ATM,Demo Electronics,Kochi,Failed
+Transactions,TXN001934,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN001934,2026-06-15,03:23:18,Credit,12000.0,ATM,Demo Electronics,Coimbatore,Success
+Transactions,TXN026686,Invalid,Invalid transaction_type; ,ACC000427,,,,,,,,TXN026686,2026-04-28,04:56:53,,4000.0,ATM,Demo Restaurant,Nagpur,Success
+Transactions,TXN012317,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN012317,2026-11-26,14:57:41,Debit,70547.15,NEFT,Demo Online Store,Chennai,Success
+Transactions,TXN003295,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN003295,2026-11-16,11:57:48,Debit,8000.0,ATM,Demo Utility Services,Coimbatore,Success
+Transactions,TXN003630,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN003630,2026-09-20,00:34:19,Credit,2919.65,IMPS,Demo Travel Agency,Hyderabad,Success
+Transactions,TXN013222,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN013222,2026-10-30,03:58:30,Debit,2000.0,ATM,Demo Electronics,Kochi,Failed
+Transactions,TXN025299,Invalid,Negative amount requires verification; ,ACC000162,,,,,,,,TXN025299,2026-08-26,20:55:25,Debit,-8601.0,UPI,Demo Travel Agency,Thiruvananthapuram,Failed
+Transactions,TXN012313,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN012313,2026-07-28,04:11:10,Debit,9259.86,UPI,Demo Clothing Store,Patna,Success
+Transactions,TXN005960,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN005960,2026-03-12,00:25:53,Debit,41448.57,IMPS,Demo Clothing Store,Mumbai,Success
+Transactions,TXN009511,Invalid,Invalid transaction_type; ,ACC000286,,,,,,,,TXN009511,2026-09-26,00:12:40,,1375.86,UPI,Demo Fuel Station,Ahmedabad,Success
+Transactions,TXN010955,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN010955,2026-03-27,16:13:20,Debit,3415.89,UPI,ATM Withdrawal,Mumbai,Success
+Transactions,TXN014278,Invalid,Account reference missing or invalid; ,ACC001197,,,,,,,,TXN014278,2026-09-17,21:43:21,Credit,86.17,UPI,ATM Withdrawal,Coimbatore,Success
+Transactions,TXN018361,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN018361,2026-10-06,21:31:14,Debit,3217.29,UPI,Demo Travel Agency,Hyderabad,Failed
+Transactions,TXN006810,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN006810,2026-08-30,14:53:00,Credit,120.6,UPI,Demo Online Store,Mumbai,Success
+Transactions,TXN005645,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN005645,2026-06-02,08:45:59,Debit,6500.0,ATM,Demo Fuel Station,Mumbai,Success
+Transactions,TXN012044,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN012044,2026-08-28,21:43:03,Debit,1736.95,UPI,Demo Restaurant,Mysuru,Success
+Transactions,TXN027828,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN027828,2026-09-05,08:19:57,Credit,1578.33,UPI,Demo Electronics,Mumbai,Success
+Transactions,TXN029569,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN029569,2026-02-06,01:02:46,Debit,12500.0,ATM,Demo Clothing Store,Kochi,Failed
+Transactions,TXN013246,Invalid,Negative amount requires verification; ,ACC000409,,,,,,,,TXN013246,2026-08-16,13:28:32,Debit,-5739.7,Card,Demo Restaurant,Hubballi,Failed
+Transactions,TXN013285,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN013285,2026-08-11,00:16:16,Debit,8887.92,UPI,Demo Restaurant,Mysuru,Success
+Transactions,TXN016965,Invalid,Invalid transaction_status; ,ACC000047,,,,,,,,TXN016965,2026-02-15,13:04:37,Debit,17590.75,Card,Demo Travel Agency,Mangaluru,
+Transactions,TXN021473,Invalid,Account reference missing or invalid; ,ACC001195,,,,,,,,TXN021473,2026-09-21,06:11:44,Debit,45442.59,NEFT,Demo Pharmacy,Hyderabad,Success
+Transactions,TXN001061,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN001061,2026-02-11,16:55:06,Debit,64706.25,NEFT,Demo Clothing Store,Ahmedabad,Success
+Transactions,TXN005601,Invalid,Negative amount requires verification; ,ACC000623,,,,,,,,TXN005601,2026-03-12,12:44:08,Debit,-4041.3,UPI,Demo Hospital,Coimbatore,Success
+Transactions,TXN011297,Invalid,Account reference missing or invalid; ,ACC999999,,,,,,,,TXN011297,2026-03-17,12:16:19,Debit,5657.99,UPI,Demo Travel Agency,Belagavi,Success
+Transactions,TXN026104,Invalid,Account reference missing or invalid; ,ACC001193,,,,,,,,TXN026104,2026-10-26,11:22:32,Debit,4974.91,UPI,ATM Withdrawal,Mysuru,Success
+Transactions,TXN008121,Invalid,Account reference missing or invalid; ,ACC001196,,,,,,,,TXN008121,2026-03-21,03:22:50,Debit,6672.11,UPI,Bank Transfer,Mumbai,Success
+Transactions,TXN005792,Invalid,Account reference missing or invalid; ,ACC001194,,,,,,,,TXN005792,2026-06-08,19:13:11,Debit,10000.0,ATM,Demo Utility Services,Kochi,Success
+Transactions,TXN028606,Invalid,Invalid transaction_status; ,ACC000243,,,,,,,,TXN028606,2026-07-09,15:26:27,Debit,1806.66,UPI,Demo Fuel Station,Mysuru,
+Transactions,TXN018142,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN018142,2026-05-08,18:38:59,Debit,5539.19,UPI,Demo Online Store,Mumbai,Success
+Transactions,TXN012186,Invalid,Account reference missing or invalid; ,ACC001192,,,,,,,,TXN012186,2026-01-03,00:28:05,Debit,22340.03,Card,Demo Online Store,Chennai,Success
+Transactions,TXN011654,Invalid,Account reference missing or invalid; ,ACC001200,,,,,,,,TXN011654,2026-03-16,09:21:32,Credit,8321.99,UPI,ATM Withdrawal,Mumbai,Success

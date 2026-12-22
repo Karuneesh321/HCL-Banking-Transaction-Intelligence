@@ -1,0 +1,495 @@
+dataset,record_id,column,original_value,issue,action
+Accounts,ACC001191,customer_id,,Missing customer_id,Quarantined: Incomplete
+Accounts,ACC001192,customer_id,,Missing customer_id,Quarantined: Incomplete
+Accounts,ACC001193,customer_id,,Missing customer_id,Quarantined: Incomplete
+Accounts,ACC001194,customer_id,,Missing customer_id,Quarantined: Incomplete
+Accounts,ACC001195,customer_id,,Missing customer_id,Quarantined: Incomplete
+Accounts,ACC001196,customer_id,CUST999999,Customer reference does not exist,Quarantined: Invalid
+Accounts,ACC001197,customer_id,CUST999999,Customer reference does not exist,Quarantined: Invalid
+Accounts,ACC001198,customer_id,CUST999999,Customer reference does not exist,Quarantined: Invalid
+Accounts,ACC001199,customer_id,CUST999999,Customer reference does not exist,Quarantined: Invalid
+Accounts,ACC001200,customer_id,CUST999999,Customer reference does not exist,Quarantined: Invalid
+Accounts,ACC001181,branch_name,Unknown Branch,Branch name mismatch,Corrected using Branch Master
+Accounts,ACC001182,branch_name,Unknown Branch,Branch name mismatch,Corrected using Branch Master
+Accounts,ACC001183,branch_name,Unknown Branch,Branch name mismatch,Corrected using Branch Master
+Accounts,ACC001184,branch_name,Unknown Branch,Branch name mismatch,Corrected using Branch Master
+Accounts,ACC001185,branch_name,Unknown Branch,Branch name mismatch,Corrected using Branch Master
+Transactions,TXN000517,transaction_id,TXN000517,Exact duplicate record,Duplicate excluded
+Transactions,TXN000513,transaction_id,TXN000513,Exact duplicate record,Duplicate excluded
+Transactions,TXN000539,transaction_id,TXN000539,Exact duplicate record,Duplicate excluded
+Transactions,TXN000537,transaction_id,TXN000537,Exact duplicate record,Duplicate excluded
+Transactions,TXN000548,transaction_id,TXN000548,Exact duplicate record,Duplicate excluded
+Transactions,TXN000510,transaction_id,TXN000510,Exact duplicate record,Duplicate excluded
+Transactions,TXN000507,transaction_id,TXN000507,Exact duplicate record,Duplicate excluded
+Transactions,TXN000533,transaction_id,TXN000533,Exact duplicate record,Duplicate excluded
+Transactions,TXN000536,transaction_id,TXN000536,Exact duplicate record,Duplicate excluded
+Transactions,TXN000550,transaction_id,TXN000550,Exact duplicate record,Duplicate excluded
+Transactions,TXN000519,transaction_id,TXN000519,Exact duplicate record,Duplicate excluded
+Transactions,TXN000541,transaction_id,TXN000541,Exact duplicate record,Duplicate excluded
+Transactions,TXN000512,transaction_id,TXN000512,Exact duplicate record,Duplicate excluded
+Transactions,TXN000528,transaction_id,TXN000528,Exact duplicate record,Duplicate excluded
+Transactions,TXN000534,transaction_id,TXN000534,Exact duplicate record,Duplicate excluded
+Transactions,TXN000501,transaction_id,TXN000501,Exact duplicate record,Duplicate excluded
+Transactions,TXN000544,transaction_id,TXN000544,Exact duplicate record,Duplicate excluded
+Transactions,TXN000511,transaction_id,TXN000511,Exact duplicate record,Duplicate excluded
+Transactions,TXN000531,transaction_id,TXN000531,Exact duplicate record,Duplicate excluded
+Transactions,TXN000532,transaction_id,TXN000532,Exact duplicate record,Duplicate excluded
+Transactions,TXN000543,transaction_id,TXN000543,Exact duplicate record,Duplicate excluded
+Transactions,TXN000545,transaction_id,TXN000545,Exact duplicate record,Duplicate excluded
+Transactions,TXN000520,transaction_id,TXN000520,Exact duplicate record,Duplicate excluded
+Transactions,TXN000525,transaction_id,TXN000525,Exact duplicate record,Duplicate excluded
+Transactions,TXN000502,transaction_id,TXN000502,Exact duplicate record,Duplicate excluded
+Transactions,TXN000535,transaction_id,TXN000535,Exact duplicate record,Duplicate excluded
+Transactions,TXN000516,transaction_id,TXN000516,Exact duplicate record,Duplicate excluded
+Transactions,TXN000504,transaction_id,TXN000504,Exact duplicate record,Duplicate excluded
+Transactions,TXN000518,transaction_id,TXN000518,Exact duplicate record,Duplicate excluded
+Transactions,TXN000509,transaction_id,TXN000509,Exact duplicate record,Duplicate excluded
+Transactions,TXN000538,transaction_id,TXN000538,Exact duplicate record,Duplicate excluded
+Transactions,TXN000523,transaction_id,TXN000523,Exact duplicate record,Duplicate excluded
+Transactions,TXN000508,transaction_id,TXN000508,Exact duplicate record,Duplicate excluded
+Transactions,TXN000542,transaction_id,TXN000542,Exact duplicate record,Duplicate excluded
+Transactions,TXN000549,transaction_id,TXN000549,Exact duplicate record,Duplicate excluded
+Transactions,TXN000524,transaction_id,TXN000524,Exact duplicate record,Duplicate excluded
+Transactions,TXN000529,transaction_id,TXN000529,Exact duplicate record,Duplicate excluded
+Transactions,TXN000506,transaction_id,TXN000506,Exact duplicate record,Duplicate excluded
+Transactions,TXN000521,transaction_id,TXN000521,Exact duplicate record,Duplicate excluded
+Transactions,TXN000530,transaction_id,TXN000530,Exact duplicate record,Duplicate excluded
+Transactions,TXN000514,transaction_id,TXN000514,Exact duplicate record,Duplicate excluded
+Transactions,TXN000526,transaction_id,TXN000526,Exact duplicate record,Duplicate excluded
+Transactions,TXN000547,transaction_id,TXN000547,Exact duplicate record,Duplicate excluded
+Transactions,TXN000546,transaction_id,TXN000546,Exact duplicate record,Duplicate excluded
+Transactions,TXN000515,transaction_id,TXN000515,Exact duplicate record,Duplicate excluded
+Transactions,TXN000527,transaction_id,TXN000527,Exact duplicate record,Duplicate excluded
+Transactions,TXN000540,transaction_id,TXN000540,Exact duplicate record,Duplicate excluded
+Transactions,TXN000505,transaction_id,TXN000505,Exact duplicate record,Duplicate excluded
+Transactions,TXN000522,transaction_id,TXN000522,Exact duplicate record,Duplicate excluded
+Transactions,TXN000503,transaction_id,TXN000503,Exact duplicate record,Duplicate excluded
+Transactions,TXN003411,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN017589,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN015545,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN022109,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN011196,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN008648,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN009406,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN023063,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN003166,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN011628,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN016307,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN004198,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN013731,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN028963,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN006321,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN022538,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN004238,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN021708,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN012444,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN006930,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN018807,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN021342,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN023749,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN007775,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN024619,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN022336,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN017080,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN017154,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN010757,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN024364,account_id,,Missing account_id,Quarantined: Incomplete
+Transactions,TXN026446,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN022398,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN016258,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN013803,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN029135,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN002272,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN021706,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN010612,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN007122,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN027590,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN006458,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN006267,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN021822,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN015438,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN029886,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN021696,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN016767,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN018632,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN019523,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN023712,transaction_amount,,Missing transaction_amount,Quarantined: Incomplete
+Transactions,TXN025059,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005122,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN019993,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN025507,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011741,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN026051,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN014419,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN023491,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN010884,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN002905,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012706,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN007913,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005501,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN013317,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN008687,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN029405,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN006629,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN004581,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011936,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN019403,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN029384,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN013587,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN014009,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN029238,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018404,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN022391,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN028437,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN004257,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN010508,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016008,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016234,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN010106,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN008769,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020321,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020788,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005549,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN001372,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN009560,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020212,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN029159,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN019877,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018544,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005909,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018884,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018912,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN007242,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN014119,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN000829,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN021819,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN004307,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN022864,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN006435,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN009871,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN013268,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN023685,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN015354,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN014970,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN000467,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN007748,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016784,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN019408,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011671,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011424,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012438,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN007248,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016593,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN028229,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN014421,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN015183,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN013283,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN007357,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN006046,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN014092,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN000520,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN029304,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN025443,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN004114,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN027728,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN015269,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011675,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN029580,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN001242,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN008269,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN023189,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN001223,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN003539,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN001346,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN009845,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN003935,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN024683,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN025613,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN029561,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN023903,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016665,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN008331,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011947,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN017800,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN021064,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN029789,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011851,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN028595,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN008914,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN010114,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN024514,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN023508,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN023457,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016621,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN013618,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN008621,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN025545,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN021186,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN007817,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN028259,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN007771,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018437,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012139,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN025609,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN004724,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN028913,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN021147,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN008747,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN006097,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012623,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005197,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN015978,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011518,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN000991,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN022452,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN028046,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN019294,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN019021,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN004747,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN027276,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN025974,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN014416,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN027541,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018282,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020189,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN023057,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005790,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN002979,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN000428,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN019499,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN019955,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN006619,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN022628,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN019837,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN009835,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005168,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN010539,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN007599,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN014770,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN017277,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020895,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN006652,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN002757,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016113,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN013090,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN021621,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016935,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020875,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016743,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020635,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN007870,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN015154,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN025703,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005580,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011911,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012447,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN024883,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN002786,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN024454,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN003558,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN001408,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN024461,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN024854,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN013257,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN028301,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN028473,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN017797,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005418,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN001883,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020901,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN021616,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN010531,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020956,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020516,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN021890,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN001095,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018149,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN006846,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN010989,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN001962,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN017271,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018381,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016733,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN004332,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN014672,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012208,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020286,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN010809,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN008113,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005635,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN015515,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN014825,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN022795,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018972,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN015907,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN020022,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN003936,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018331,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN003631,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN015997,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN025834,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012498,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN022761,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016911,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN017372,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012131,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN008180,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN000588,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN026976,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN008707,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011436,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN000164,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN025477,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN009075,account_id,ACC001199,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN010755,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN017728,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN015223,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN021928,account_id,ACC001198,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN010434,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN029283,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN009904,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN001934,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012317,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN003295,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN003630,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN013222,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012313,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005960,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN010955,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN014278,account_id,ACC001197,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018361,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN006810,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005645,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012044,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN027828,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN029569,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN013285,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN021473,account_id,ACC001195,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN001061,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011297,account_id,ACC999999,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN026104,account_id,ACC001193,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN008121,account_id,ACC001196,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN005792,account_id,ACC001194,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN018142,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN012186,account_id,ACC001192,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN011654,account_id,ACC001200,Account reference missing or invalid,Quarantined: Invalid
+Transactions,TXN016405,transaction_date,04/08/2026,Inconsistent date/time format,Standardised to 2026-08-04
+Transactions,TXN001669,transaction_date,11/06/2026,Inconsistent date/time format,Standardised to 2026-06-11
+Transactions,TXN003980,transaction_date,24/03/2026,Inconsistent date/time format,Standardised to 2026-03-24
+Transactions,TXN015028,transaction_date,24/09/2026,Inconsistent date/time format,Standardised to 2026-09-24
+Transactions,TXN003190,transaction_date,24/08/2026,Inconsistent date/time format,Standardised to 2026-08-24
+Transactions,TXN020499,transaction_date,21/08/2026,Inconsistent date/time format,Standardised to 2026-08-21
+Transactions,TXN007475,transaction_date,18/04/2026,Inconsistent date/time format,Standardised to 2026-04-18
+Transactions,TXN002622,transaction_date,31/05/2026,Inconsistent date/time format,Standardised to 2026-05-31
+Transactions,TXN015479,transaction_date,04/02/2026,Inconsistent date/time format,Standardised to 2026-02-04
+Transactions,TXN019826,transaction_date,13/02/2026,Inconsistent date/time format,Standardised to 2026-02-13
+Transactions,TXN002474,transaction_date,26/08/2026,Inconsistent date/time format,Standardised to 2026-08-26
+Transactions,TXN025513,transaction_date,24/08/2026,Inconsistent date/time format,Standardised to 2026-08-24
+Transactions,TXN007461,transaction_date,25/04/2026,Inconsistent date/time format,Standardised to 2026-04-25
+Transactions,TXN017574,transaction_date,11/08/2026,Inconsistent date/time format,Standardised to 2026-08-11
+Transactions,TXN017417,transaction_date,09/11/2026,Inconsistent date/time format,Standardised to 2026-11-09
+Transactions,TXN020790,transaction_date,13/01/2026,Inconsistent date/time format,Standardised to 2026-01-13
+Transactions,TXN004332,transaction_date,28/03/2026,Inconsistent date/time format,Standardised to 2026-03-28
+Transactions,TXN009742,transaction_date,11/02/2026,Inconsistent date/time format,Standardised to 2026-02-11
+Transactions,TXN017583,transaction_date,01/08/2026,Inconsistent date/time format,Standardised to 2026-08-01
+Transactions,TXN023577,transaction_date,16/07/2026,Inconsistent date/time format,Standardised to 2026-07-16
+Transactions,TXN011283,transaction_time,10:55:03 PM,Inconsistent date/time format,Standardised to 22:55:03
+Transactions,TXN009173,transaction_time,09:21:22 PM,Inconsistent date/time format,Standardised to 21:21:22
+Transactions,TXN008479,transaction_time,06:08:07 AM,Inconsistent date/time format,Standardised to 06:08:07
+Transactions,TXN018042,transaction_time,09:40:08 AM,Inconsistent date/time format,Standardised to 09:40:08
+Transactions,TXN022435,transaction_time,09:04:45 PM,Inconsistent date/time format,Standardised to 21:04:45
+Transactions,TXN005937,transaction_time,11:41:16 PM,Inconsistent date/time format,Standardised to 23:41:16
+Transactions,TXN024158,transaction_time,09:13:45 PM,Inconsistent date/time format,Standardised to 21:13:45
+Transactions,TXN019383,transaction_time,01:30:12 PM,Inconsistent date/time format,Standardised to 13:30:12
+Transactions,TXN015219,transaction_time,02:56:21 AM,Inconsistent date/time format,Standardised to 02:56:21
+Transactions,TXN004399,transaction_time,05:43:56 PM,Inconsistent date/time format,Standardised to 17:43:56
+Transactions,TXN024037,transaction_time,01:35:49 PM,Inconsistent date/time format,Standardised to 13:35:49
+Transactions,TXN003709,transaction_time,11:00:19 PM,Inconsistent date/time format,Standardised to 23:00:19
+Transactions,TXN018720,transaction_time,01:21:22 AM,Inconsistent date/time format,Standardised to 01:21:22
+Transactions,TXN014127,transaction_time,04:23:15 AM,Inconsistent date/time format,Standardised to 04:23:15
+Transactions,TXN007066,transaction_time,11:06:22 AM,Inconsistent date/time format,Standardised to 11:06:22
+Transactions,TXN014843,transaction_time,08:51:59 PM,Inconsistent date/time format,Standardised to 20:51:59
+Transactions,TXN002284,transaction_time,01:54:25 PM,Inconsistent date/time format,Standardised to 13:54:25
+Transactions,TXN003085,transaction_time,03:13:17 AM,Inconsistent date/time format,Standardised to 03:13:17
+Transactions,TXN006343,transaction_time,01:08:46 PM,Inconsistent date/time format,Standardised to 13:08:46
+Transactions,TXN011658,transaction_time,03:45:57 AM,Inconsistent date/time format,Standardised to 03:45:57
+Transactions,TXN005437,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN004417,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN019834,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN009724,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN010319,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN029077,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN020868,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN006168,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN012823,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN010731,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN013114,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN013307,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN014346,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN027703,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN022879,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN015254,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN013270,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN022670,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN026686,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN009511,transaction_type,Unknown,Invalid transaction_type,Quarantined: Invalid
+Transactions,TXN022257,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN012597,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN018124,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN023303,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN001723,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN016278,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN013590,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN010574,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN024568,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN023769,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN013446,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN020580,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN013570,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN022555,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN022650,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN029310,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN018811,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN004482,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN016965,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN028606,transaction_status,Unknown,Invalid transaction_status,Quarantined: Invalid
+Transactions,TXN025274,transaction_amount,-4000.00,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN023797,transaction_amount,-6886.13,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN012260,transaction_amount,-19118.59,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN014308,transaction_amount,-2500.00,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN018171,transaction_amount,-7838.18,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN022406,transaction_amount,-16000.00,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN004526,transaction_amount,-9385.74,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN006207,transaction_amount,-8500.00,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN021233,transaction_amount,-708.08,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN028834,transaction_amount,-5713.89,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN028470,transaction_amount,-5000.00,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN027280,transaction_amount,-1859.86,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN008299,transaction_amount,-4622.93,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN027744,transaction_amount,-515.50,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN023448,transaction_amount,-7662.72,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN018913,transaction_amount,-8732.83,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN007271,transaction_amount,-16000.00,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN015838,transaction_amount,-26510.51,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN028889,transaction_amount,-8968.63,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN012286,transaction_amount,-9521.17,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN022187,transaction_amount,-8763.53,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN008633,transaction_amount,-7487.24,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN014634,transaction_amount,-404.82,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN025728,transaction_amount,-2079.32,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN012005,transaction_amount,-8678.09,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN007379,transaction_amount,-4655.44,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN017258,transaction_amount,-18480.47,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN018303,transaction_amount,-3991.05,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN027827,transaction_amount,-37386.58,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN026365,transaction_amount,-8342.69,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN020451,transaction_amount,-9223.20,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN019943,transaction_amount,-4108.11,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN013007,transaction_amount,-5434.64,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN027112,transaction_amount,-11000.00,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN027395,transaction_amount,-23080.08,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN017916,transaction_amount,-7767.46,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN003755,transaction_amount,-34493.60,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN025299,transaction_amount,-8601.00,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN013246,transaction_amount,-5739.70,Negative amount requires verification,Quarantined: Invalid
+Transactions,TXN005601,transaction_amount,-4041.30,Negative amount requires verification,Quarantined: Invalid

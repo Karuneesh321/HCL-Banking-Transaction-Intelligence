@@ -1,0 +1,5 @@
+dataset,raw_records,valid_records,invalid_records,incomplete_records,duplicate_records,rejected_records
+Customers,1000,1000,0,0,0,0
+Branches,20,20,0,0,0,0
+Accounts,1200,1190,5,5,0,10
+Transactions,30000,29561,389,50,50,439
