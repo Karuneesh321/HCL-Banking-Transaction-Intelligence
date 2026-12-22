@@ -1,0 +1,16 @@
+SUSPICIOUS ACTIVITY DETECTION SUMMARY
+=======================================================
+Execution date: 2026-12-22 11:17:09.412957
+Total transactions: 29,561
+Total rule alerts: 208
+Suspicious transactions: 208
+Non-flagged transactions: 29,353
+Suspicious accounts: 178
+High risk: 4
+Medium risk: 204
+Low risk: 29,353
+Suspicious percentage: 0.70%
+Injected scenarios passed: 7/7
+Execution time: 3.38 seconds
+=======================================================
+Alerts indicate suspicious activity, not confirmed fraud.

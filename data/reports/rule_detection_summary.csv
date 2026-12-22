@@ -1,0 +1,8 @@
+rule_id,rule_name,base_risk_category,rule_score,alert_count,unique_transactions,unique_accounts,flagged_transaction_amount
+R01,High-value transaction,High,70,1,1,1,250000.00
+R02,Rapid transactions,Medium,40,1,1,1,1900.00
+R03,Excessive daily transactions,Medium,40,15,15,1,20250.00
+R04,Geographical anomaly,High,80,1,1,1,7000.00
+R05,Repeated failures followed by success,High,80,1,1,1,10000.00
+R06,Account status violation,High,90,1,1,1,15000.00
+R07,Unusual debit amount,Medium,50,188,188,172,10492284.61
