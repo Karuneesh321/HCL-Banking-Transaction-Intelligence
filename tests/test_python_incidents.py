@@ -15,14 +15,21 @@ from clean_data import clean_all_datasets
 from detection_rules import detect_r03
 
 
+
+if __package__:
+    from .python_pipeline_fixture import build_workspace
+else:
+    from python_pipeline_fixture import build_workspace
+
 class TestPythonIncidents(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
+        cls.fixture_root = build_workspace(cls.addClassCleanup, detection=False)
 
         cls.baseline = {
             name: pd.read_csv(
-                ROOT / "data" / "cleaned" / f"{name}.csv",
+                cls.fixture_root / "data" / "cleaned" / f"{name}.csv",
                 dtype=str,
                 keep_default_na=False
             )

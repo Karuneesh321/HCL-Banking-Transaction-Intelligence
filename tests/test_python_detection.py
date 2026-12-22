@@ -31,37 +31,44 @@ EXPECTED_ALERTS = {
 }
 
 
+
+if __package__:
+    from .python_pipeline_fixture import build_workspace
+else:
+    from python_pipeline_fixture import build_workspace
+
 class TestPythonDetection(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
+        cls.fixture_root = build_workspace(cls.addClassCleanup, detection=True)
 
         cls.transactions = pd.read_csv(
-            CLEANED / "Transactions.csv"
+            cls.fixture_root / "data" / "cleaned" / "Transactions.csv"
         )
 
         cls.accounts = pd.read_csv(
-            CLEANED / "Accounts.csv"
+            cls.fixture_root / "data" / "cleaned" / "Accounts.csv"
         )
 
         cls.alerts = pd.read_csv(
-            REPORTS / "suspicious_activity_alerts.csv"
+            cls.fixture_root / "data" / "reports" / "suspicious_activity_alerts.csv"
         )
 
         cls.risk = pd.read_csv(
-            REPORTS / "transaction_risk_scores.csv"
+            cls.fixture_root / "data" / "reports" / "transaction_risk_scores.csv"
         )
 
         cls.suspicious = pd.read_csv(
-            REPORTS / "suspicious_transactions.csv"
+            cls.fixture_root / "data" / "reports" / "suspicious_transactions.csv"
         )
 
         cls.rule_summary = pd.read_csv(
-            REPORTS / "rule_detection_summary.csv"
+            cls.fixture_root / "data" / "reports" / "rule_detection_summary.csv"
         )
 
         cls.scenarios = pd.read_csv(
-            REPORTS / "detection_test_results.csv"
+            cls.fixture_root / "data" / "reports" / "detection_test_results.csv"
         )
 
     def verify_scenario(self, rule, account, expected):
