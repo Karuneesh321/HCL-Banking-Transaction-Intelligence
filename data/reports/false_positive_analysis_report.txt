@@ -1,0 +1,39 @@
+=================================================================
+INC-07: FALSE-POSITIVE REVIEW AND SENSITIVITY ANALYSIS
+=================================================================
+
+1. BASELINE DETECTION RESULTS
+Total transactions: 29561
+Total rule alerts: 208
+Unique suspicious transactions: 208
+
+2. RULE-WISE ALERT DISTRIBUTION
+R01: 1 alerts (0.48%)
+R02: 1 alerts (0.48%)
+R03: 15 alerts (7.21%)
+R04: 1 alerts (0.48%)
+R05: 1 alerts (0.48%)
+R06: 1 alerts (0.48%)
+R07: 188 alerts (90.38%)
+
+3. R07 THRESHOLD SENSITIVITY ANALYSIS
+Baseline R07 reproduction: PASS
+ threshold_multiplier  minimum_prior_debits  alert_count  unique_accounts  alert_reduction_vs_baseline_pct  controlled_scenario_detected
+                    3                    10          578              440                          -207.45                          True
+                    5                    10          188              172                             0.00                          True
+                    7                    10           50               48                            73.40                          True
+                   10                    10            4                4                            97.87                          True
+
+4. POTENTIAL FALSE-POSITIVE REVIEW
+Alert records prepared for review: 208
+Confirmed false positives: Not established
+Confirmed fraud cases: Not established
+
+5. INVESTIGATION CONCLUSION
+Suspicious alerts require manual investigation.
+Higher thresholds may reduce alert volume.
+Reduced alert volume does not prove improved accuracy.
+The original R07 threshold remains unchanged at 5x.
+No fraud ground-truth labels are available.
+
+RESULT: FALSE-POSITIVE REVIEW COMPLETED

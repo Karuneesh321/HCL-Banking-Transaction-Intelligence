@@ -1,0 +1,49 @@
+test_01_transaction_count_reconciliation (__main__.TestPythonReconciliation.test_01_transaction_count_reconciliation) ... 
+CHECK 01: Transaction reconciliation
+Raw transactions: 30000
+Rejected transactions: 439
+Cleaned transactions: 29561
+Dashboard source records: 29561
+RESULT: PASS
+ok
+test_02_dashboard_mismatch_simulation (__main__.TestPythonReconciliation.test_02_dashboard_mismatch_simulation) ... 
+CHECK 02: Dashboard mismatch simulation
+Expected transaction count: 29561
+Incorrect dashboard count: 29571
+Duplicate records introduced: 10
+Mismatch detected: PASS
+Corrected dashboard count: 29561
+RESULT: PASS
+ok
+test_03_suspicious_transaction_reconciliation (__main__.TestPythonReconciliation.test_03_suspicious_transaction_reconciliation) ... 
+CHECK 03: Suspicious activity reconciliation
+Total rule alerts: 208
+Unique suspicious transactions: 208
+Dashboard suspicious count: 208
+RESULT: PASS
+ok
+test_04_transaction_status_reconciliation (__main__.TestPythonReconciliation.test_04_transaction_status_reconciliation) ... 
+CHECK 04: Transaction status reconciliation
+Failed: 1,814
+Pending: 577
+Success: 27,170
+RESULT: PASS
+ok
+test_05_risk_category_reconciliation (__main__.TestPythonReconciliation.test_05_risk_category_reconciliation) ... 
+CHECK 05: Risk category reconciliation
+Low: 29,353
+Medium: 204
+High: 4
+RESULT: PASS
+ok
+test_06_transaction_amount_reconciliation (__main__.TestPythonReconciliation.test_06_transaction_amount_reconciliation) ... 
+CHECK 06: Transaction amount reconciliation
+Cleaned amount: INR 371,809,718.18
+Dashboard source amount: INR 371,809,718.18
+RESULT: PASS
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.141s
+
+OK
