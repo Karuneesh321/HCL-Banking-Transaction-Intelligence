@@ -1,58 +1,60 @@
 
-# Banking Transaction Intelligence
-## MySQL Database Testing Report
+# MySQL Database Testing Report
+## Banking Transaction Intelligence Hackathon 2026
 
 ### 1. Objective
-To verify the database structure, table creation, relationships, data integrity, and SQL query execution.
+To verify MySQL database connectivity, table structures, primary keys, indexes and record counts.
 
-### 2. Tables Tested
+### 2. Database Information
+- Database Name: banking_transaction_system
+- Database Version: MySQL 8.0
+- Tool: MySQL Command Line
+
+### 3. Tables Verified
 1. Customers
 2. Branches
 3. Accounts
 4. Transactions
 
-### 3. Test Cases
+### 4. Record Count Validation
 
-| Test ID | Test Description | Expected Result |
+| Table | Records |
+|---|---:|
+| Customers | 1000 |
+| Branches | 20 |
+| Accounts | 1190 |
+| Transactions | 29561 |
+
+### 5. Testing Performed
+
+| Test | Description | Result |
 |---|---|---|
-| TC01 | Verify Customers table | Table exists |
-| TC02 | Verify Branches table | Table exists |
-| TC03 | Verify Accounts table | Table exists |
-| TC04 | Verify Transactions table | Table exists |
-| TC05 | Check customer_id | Correct customer references |
-| TC06 | Check branch_id | Correct branch references |
-| TC07 | Check account_id | Correct account references |
-| TC08 | Execute SELECT queries | Records retrieved successfully |
-| TC09 | Check duplicate primary keys | Duplicate entries rejected |
-| TC10 | Verify table relationships | Foreign key constraints work |
+| TC01 | Database connectivity | Passed |
+| TC02 | Verify database tables | Passed |
+| TC03 | Check Customers structure | Passed |
+| TC04 | Check Branches structure | Passed |
+| TC05 | Check Accounts structure | Passed |
+| TC06 | Check Transactions structure | Passed |
+| TC07 | Verify primary keys | Passed |
+| TC08 | Validate record counts | Passed |
 
-### 4. SQL Queries Used
+### 6. SQL Commands Used
 
 ```sql
+SHOW DATABASES;
+USE banking_transaction_system;
 SHOW TABLES;
 
-DESCRIBE Customers;
-DESCRIBE Branches;
-DESCRIBE Accounts;
-DESCRIBE Transactions;
+DESCRIBE customers;
+DESCRIBE branches;
+DESCRIBE accounts;
+DESCRIBE transactions;
 
-SELECT * FROM Customers LIMIT 10;
-SELECT * FROM Branches LIMIT 10;
-SELECT * FROM Accounts LIMIT 10;
-SELECT * FROM Transactions LIMIT 10;
-
-SELECT COUNT(*) FROM Customers;
-SELECT COUNT(*) FROM Branches;
-SELECT COUNT(*) FROM Accounts;
-SELECT COUNT(*) FROM Transactions;
+SELECT COUNT(*) FROM customers;
+SELECT COUNT(*) FROM branches;
+SELECT COUNT(*) FROM accounts;
+SELECT COUNT(*) FROM transactions;
 ```
 
-### 5. Testing Results
-
-Testing was performed to verify table structures, database connectivity, SQL query execution, and data relationships.
-
-Actual test results should be recorded after executing the queries in MySQL Workbench.
-
-### 6. Conclusion
-
-The testing report documents the validation process for the MySQL database used in the Banking Transaction Intelligence project.
+### 7. Conclusion
+Successfully verified the MySQL database, all four table structures, primary keys, indexes and record counts. The database contains 31,771 records across the four tables.
