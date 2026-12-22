@@ -1,9 +1,7 @@
+CREATE DATABASE IF NOT EXISTS banking_transaction_system
+    CHARACTER SET utf8mb4
+    COLLATE utf8mb4_unicode_ci;
 
-CREATE DATABASE IF NOT EXISTS Banking_Transaction_System;
+USE banking_transaction_system;
 
-USE Banking_Transaction_System;
-
--- Verify database creation
-SHOW DATABASES;
-
-SELECT DATABASE() AS Current_Database;
+SELECT DATABASE() AS current_database;
