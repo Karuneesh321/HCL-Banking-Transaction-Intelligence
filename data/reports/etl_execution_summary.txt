@@ -1,0 +1,13 @@
+BANKING ETL EXECUTION SUMMARY
+=======================================================
+Execution date: 2026-12-22 11:13:23.783243
+Execution status: SUCCESS
+Raw records: 32,220
+Valid records: 31,771
+Invalid records: 394
+Incomplete records: 55
+Rejected records: 449
+Quality issues: 494
+Acceptance rate: 98.61%
+Execution time: 0.54 seconds
+=======================================================

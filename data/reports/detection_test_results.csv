@@ -1,0 +1,8 @@
+rule_id,account_id,scenario,matched_alerts,test_result
+R01,ACC000001,High-value transaction,1,PASS
+R02,ACC000002,Rapid transactions,1,PASS
+R03,ACC000003,Excessive daily transactions,15,PASS
+R04,ACC000004,Geographical anomaly,1,PASS
+R05,ACC000005,Repeated failures followed by success,1,PASS
+R06,ACC000006,Account status violation,1,PASS
+R07,ACC000007,Unusual debit amount,1,PASS
