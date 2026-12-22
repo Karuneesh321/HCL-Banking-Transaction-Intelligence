@@ -1,0 +1,25 @@
+test_01_high_value_transaction (__main__.TestPythonDetection.test_01_high_value_transaction) ... ok
+test_02_rapid_transaction_detection (__main__.TestPythonDetection.test_02_rapid_transaction_detection) ... ok
+test_03_daily_transaction_frequency (__main__.TestPythonDetection.test_03_daily_transaction_frequency) ... ok
+test_04_geographical_inconsistency (__main__.TestPythonDetection.test_04_geographical_inconsistency) ... ok
+test_05_failures_followed_by_success (__main__.TestPythonDetection.test_05_failures_followed_by_success) ... ok
+test_06_restricted_account_activity (__main__.TestPythonDetection.test_06_restricted_account_activity) ... ok
+test_07_historical_debit_detection (__main__.TestPythonDetection.test_07_historical_debit_detection) ... ok
+test_08_total_rule_alert_count (__main__.TestPythonDetection.test_08_total_rule_alert_count) ... ok
+test_09_duplicate_alert_prevention (__main__.TestPythonDetection.test_09_duplicate_alert_prevention) ... ok
+test_10_valid_transaction_references (__main__.TestPythonDetection.test_10_valid_transaction_references) ... ok
+test_11_valid_account_references (__main__.TestPythonDetection.test_11_valid_account_references) ... ok
+test_12_risk_score_boundaries (__main__.TestPythonDetection.test_12_risk_score_boundaries) ... ok
+test_13_risk_category_consistency (__main__.TestPythonDetection.test_13_risk_category_consistency) ... ok
+test_14_risk_score_aggregation (__main__.TestPythonDetection.test_14_risk_score_aggregation) ... ok
+test_15_transaction_level_record_counts (__main__.TestPythonDetection.test_15_transaction_level_record_counts) ... ok
+test_16_unique_transaction_risk_records (__main__.TestPythonDetection.test_16_unique_transaction_risk_records) ... ok
+test_17_suspicious_transaction_consistency (__main__.TestPythonDetection.test_17_suspicious_transaction_consistency) ... ok
+test_18_unflagged_transaction_risk_scores (__main__.TestPythonDetection.test_18_unflagged_transaction_risk_scores) ... ok
+test_19_rule_summary_reconciliation (__main__.TestPythonDetection.test_19_rule_summary_reconciliation) ... ok
+test_20_controlled_scenario_validation (__main__.TestPythonDetection.test_20_controlled_scenario_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.188s
+
+OK

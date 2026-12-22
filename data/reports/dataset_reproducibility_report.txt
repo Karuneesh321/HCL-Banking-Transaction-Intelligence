@@ -1,0 +1,43 @@
+=== DATASET REPRODUCIBILITY TEST ===
+Random Seed: 42
+
+STEP 1: Original dataset checksums
+9b39efc621f79142432d95e6bdf4bd6d9943e0619b87797a82864557cda4f9d0  data/raw/Accounts.csv
+2c7287d6972bc64c73f68b7b2e952828fa861a5ca7bcc340c25b3cdd17c3db54  data/raw/Branches.csv
+8ac344036a7ca0c73bb4e2f5670979a434e09707888b377c614fc877cc3e97dc  data/raw/Customers.csv
+8cd255dfd189dc5644bf7650d29ff0c404b2cc27c5f8b9ea3ed0af125db6873e  data/raw/Transactions.csv
+
+STEP 2: Regenerating datasets
+
+=======================================================
+BANKING DATASET GENERATION COMPLETED
+=======================================================
+Customers    : 1,000
+Branches     : 20
+Accounts     : 1,200
+Transactions : 30,000
+-------------------------------------------------------
+Duplicate transaction rows: 50
+Negative transaction amounts: 40
+Missing transaction amounts: 20
+
+All seven suspicious scenarios included.
+Dataset location: /Users/nandithagn/HCL-Banking-Transaction-Intelligence/data/raw
+=======================================================
+
+STEP 3: Regenerated dataset checksums
+9b39efc621f79142432d95e6bdf4bd6d9943e0619b87797a82864557cda4f9d0  data/raw/Accounts.csv
+2c7287d6972bc64c73f68b7b2e952828fa861a5ca7bcc340c25b3cdd17c3db54  data/raw/Branches.csv
+8ac344036a7ca0c73bb4e2f5670979a434e09707888b377c614fc877cc3e97dc  data/raw/Customers.csv
+8cd255dfd189dc5644bf7650d29ff0c404b2cc27c5f8b9ea3ed0af125db6873e  data/raw/Transactions.csv
+
+STEP 4: Comparing checksums
+Customers.csv    : PASS
+Branches.csv     : PASS
+Accounts.csv     : PASS
+Transactions.csv : PASS
+
+Total datasets tested: 4
+Passed: 4
+Failed: 0
+RESULT: REPRODUCIBILITY TEST PASSED

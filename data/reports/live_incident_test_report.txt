@@ -1,0 +1,35 @@
+test_01_duplicate_transaction_three_times (__main__.TestPythonIncidents.test_01_duplicate_transaction_three_times) ... 
+INC-01: Duplicate transaction ID
+Input records: 3
+Valid records retained: 1
+Duplicate records quarantined: 2
+RESULT: PASS
+ok
+test_02_missing_account_id (__main__.TestPythonIncidents.test_02_missing_account_id) ... 
+INC-02: Missing account ID
+Input records: 1
+Valid records retained: 0
+Incomplete records quarantined: 1
+RESULT: PASS
+ok
+test_03_negative_transaction_amount (__main__.TestPythonIncidents.test_03_negative_transaction_amount) ... 
+INC-03: Negative transaction amount
+Transaction amount: INR -5000
+Valid records retained: 0
+Invalid records quarantined: 1
+Action: Review possible refund or reversal
+RESULT: PASS
+ok
+test_04_excessive_daily_transactions (__main__.TestPythonIncidents.test_04_excessive_daily_transactions) ... 
+INC-04: Excessive daily transactions
+Transactions in one day: 25
+Daily threshold: 10
+Expected R03 alerts: 15
+Actual R03 alerts: 15
+RESULT: PASS
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.292s
+
+OK

@@ -4,8 +4,14 @@ from datetime import datetime
 import logging
 import time
 
-from load_data import load_all_datasets
-from clean_data import clean_all_datasets
+if __package__:
+    from .load_data import load_all_datasets
+else:
+    from load_data import load_all_datasets
+if __package__:
+    from .clean_data import clean_all_datasets
+else:
+    from clean_data import clean_all_datasets
 
 
 # Project directories

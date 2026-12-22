@@ -1,0 +1,40 @@
+test_01_etl_failure_and_recovery (__main__.TestPythonRecovery.test_01_etl_failure_and_recovery) ... 
+=== INC-05: ETL FAILURE AND RECOVERY ===
+
+STEP 1: Isolated test environment created
+
+STEP 2: Simulated missing input file
+Missing file: Transactions.csv
+
+STEP 3: Failure detection
+Exit code: 1
+Failure detected: PASS
+No cleaned transaction file created: PASS
+
+STEP 4: Missing file restored
+
+STEP 5: Restarting ETL pipeline
+Exit code: 0
+Pipeline restart: PASS
+
+STEP 6: Recovered output validation
+Customers: 1,000 records - PASS
+Branches: 20 records - PASS
+Accounts: 1,190 records - PASS
+Transactions: 29,561 records - PASS
+
+STEP 7: Recovery reconciliation
+Raw records: 32,220
+Valid records: 31,771
+Rejected records: 449
+Duplicate primary keys: 0
+Recovered datasets match baseline: PASS
+Original datasets untouched: PASS
+
+RESULT: ETL FAILURE AND RECOVERY PASSED
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.520s
+
+OK

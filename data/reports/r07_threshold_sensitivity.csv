@@ -1,0 +1,5 @@
+threshold_multiplier,minimum_prior_debits,alert_count,unique_accounts,alert_reduction_vs_baseline_pct,controlled_scenario_detected
+3,10,578,440,-207.45,True
+5,10,188,172,0.0,True
+7,10,50,48,73.4,True
+10,10,4,4,97.87,True

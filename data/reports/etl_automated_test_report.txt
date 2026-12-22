@@ -1,0 +1,25 @@
+test_01_raw_dataset_availability (__main__.TestPythonETL.test_01_raw_dataset_availability) ... ok
+test_02_raw_record_counts (__main__.TestPythonETL.test_02_raw_record_counts) ... ok
+test_03_dataset_schema_validation (__main__.TestPythonETL.test_03_dataset_schema_validation) ... ok
+test_04_cleaned_record_counts (__main__.TestPythonETL.test_04_cleaned_record_counts) ... ok
+test_05_primary_key_uniqueness (__main__.TestPythonETL.test_05_primary_key_uniqueness) ... ok
+test_06_missing_primary_keys (__main__.TestPythonETL.test_06_missing_primary_keys) ... ok
+test_07_customer_foreign_keys (__main__.TestPythonETL.test_07_customer_foreign_keys) ... ok
+test_08_branch_foreign_keys (__main__.TestPythonETL.test_08_branch_foreign_keys) ... ok
+test_09_account_foreign_keys (__main__.TestPythonETL.test_09_account_foreign_keys) ... ok
+test_10_positive_transaction_amounts (__main__.TestPythonETL.test_10_positive_transaction_amounts) ... ok
+test_11_nonnegative_account_balances (__main__.TestPythonETL.test_11_nonnegative_account_balances) ... ok
+test_12_transaction_date_standardization (__main__.TestPythonETL.test_12_transaction_date_standardization) ... ok
+test_13_transaction_time_standardization (__main__.TestPythonETL.test_13_transaction_time_standardization) ... ok
+test_14_transaction_type_validation (__main__.TestPythonETL.test_14_transaction_type_validation) ... ok
+test_15_transaction_status_validation (__main__.TestPythonETL.test_15_transaction_status_validation) ... ok
+test_16_record_reconciliation (__main__.TestPythonETL.test_16_record_reconciliation) ... ok
+test_17_quarantined_records (__main__.TestPythonETL.test_17_quarantined_records) ... ok
+test_18_data_quality_report (__main__.TestPythonETL.test_18_data_quality_report) ... ok
+test_19_branch_name_consistency (__main__.TestPythonETL.test_19_branch_name_consistency) ... ok
+test_20_account_opening_date_validation (__main__.TestPythonETL.test_20_account_opening_date_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.139s
+
+OK

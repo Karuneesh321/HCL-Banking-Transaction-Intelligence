@@ -1,0 +1,115 @@
+=== ETL IDEMPOTENCY TEST ===
+
+STEP 1: First ETL execution
+2026-12-22 12:08:53,398 | INFO | =======================================================
+2026-12-22 12:08:53,398 | INFO | BANKING ETL PIPELINE STARTED
+2026-12-22 12:08:53,398 | INFO | =======================================================
+2026-12-22 12:08:53,398 | INFO | Step 1: Loading raw datasets
+2026-12-22 12:08:53,450 | INFO | Step 2: Cleaning datasets
+2026-12-22 12:08:53,844 | INFO | Step 3: Validating cleaned datasets
+2026-12-22 12:08:53,849 | INFO | All ETL validation checks passed
+2026-12-22 12:08:53,849 | INFO | Step 4: Exporting cleaned datasets
+2026-12-22 12:08:53,853 | INFO | Exported Customers.csv | 1,000 records
+2026-12-22 12:08:53,856 | INFO | Exported Branches.csv | 20 records
+2026-12-22 12:08:53,860 | INFO | Exported Accounts.csv | 1,190 records
+2026-12-22 12:08:53,946 | INFO | Exported Transactions.csv | 29,561 records
+2026-12-22 12:08:53,946 | INFO | Step 5: Exporting reports
+2026-12-22 12:08:53,949 | INFO | Exported data_quality_report.csv | 494 records
+2026-12-22 12:08:53,950 | INFO | Exported processing_summary.csv | 4 records
+2026-12-22 12:08:53,953 | INFO | Exported quarantined_records.csv | 449 records
+2026-12-22 12:08:53,955 | INFO | ETL pipeline completed successfully
+
+=======================================================
+BANKING DATASET LOADING
+=======================================================
+Customers: 1,000 rows, 7 columns
+Branches: 20 rows, 5 columns
+Accounts: 1,200 rows, 8 columns
+Transactions: 30,000 rows, 10 columns
+
+BANKING ETL EXECUTION SUMMARY
+=======================================================
+Execution date: 2026-12-22 12:08:53.953560
+Execution status: SUCCESS
+Raw records: 32,220
+Valid records: 31,771
+Invalid records: 394
+Incomplete records: 55
+Rejected records: 449
+Quality issues: 494
+Acceptance rate: 98.61%
+Execution time: 0.56 seconds
+=======================================================
+
+     dataset  raw_records  valid_records  invalid_records  incomplete_records  duplicate_records  rejected_records
+   Customers         1000           1000                0                   0                  0                 0
+    Branches           20             20                0                   0                  0                 0
+    Accounts         1200           1190                5                   5                  0                10
+Transactions        30000          29561              389                  50                 50               439
+
+Cleaned datasets: /Users/nandithagn/HCL-Banking-Transaction-Intelligence/data/cleaned
+Reports: /Users/nandithagn/HCL-Banking-Transaction-Intelligence/data/reports
+
+STEP 2: Second ETL execution
+2026-12-22 12:08:54,443 | INFO | =======================================================
+2026-12-22 12:08:54,444 | INFO | BANKING ETL PIPELINE STARTED
+2026-12-22 12:08:54,444 | INFO | =======================================================
+2026-12-22 12:08:54,444 | INFO | Step 1: Loading raw datasets
+2026-12-22 12:08:54,481 | INFO | Step 2: Cleaning datasets
+2026-12-22 12:08:54,864 | INFO | Step 3: Validating cleaned datasets
+2026-12-22 12:08:54,868 | INFO | All ETL validation checks passed
+2026-12-22 12:08:54,868 | INFO | Step 4: Exporting cleaned datasets
+2026-12-22 12:08:54,872 | INFO | Exported Customers.csv | 1,000 records
+2026-12-22 12:08:54,873 | INFO | Exported Branches.csv | 20 records
+2026-12-22 12:08:54,877 | INFO | Exported Accounts.csv | 1,190 records
+2026-12-22 12:08:54,956 | INFO | Exported Transactions.csv | 29,561 records
+2026-12-22 12:08:54,956 | INFO | Step 5: Exporting reports
+2026-12-22 12:08:54,958 | INFO | Exported data_quality_report.csv | 494 records
+2026-12-22 12:08:54,958 | INFO | Exported processing_summary.csv | 4 records
+2026-12-22 12:08:54,961 | INFO | Exported quarantined_records.csv | 449 records
+2026-12-22 12:08:54,963 | INFO | ETL pipeline completed successfully
+
+=======================================================
+BANKING DATASET LOADING
+=======================================================
+Customers: 1,000 rows, 7 columns
+Branches: 20 rows, 5 columns
+Accounts: 1,200 rows, 8 columns
+Transactions: 30,000 rows, 10 columns
+
+BANKING ETL EXECUTION SUMMARY
+=======================================================
+Execution date: 2026-12-22 12:08:54.961798
+Execution status: SUCCESS
+Raw records: 32,220
+Valid records: 31,771
+Invalid records: 394
+Incomplete records: 55
+Rejected records: 449
+Quality issues: 494
+Acceptance rate: 98.61%
+Execution time: 0.52 seconds
+=======================================================
+
+     dataset  raw_records  valid_records  invalid_records  incomplete_records  duplicate_records  rejected_records
+   Customers         1000           1000                0                   0                  0                 0
+    Branches           20             20                0                   0                  0                 0
+    Accounts         1200           1190                5                   5                  0                10
+Transactions        30000          29561              389                  50                 50               439
+
+Cleaned datasets: /Users/nandithagn/HCL-Banking-Transaction-Intelligence/data/cleaned
+Reports: /Users/nandithagn/HCL-Banking-Transaction-Intelligence/data/reports
+
+STEP 3: Comparing ETL outputs
+Customers.csv             : PASS
+Branches.csv              : PASS
+Accounts.csv              : PASS
+Transactions.csv          : PASS
+data_quality_report.csv   : PASS
+processing_summary.csv    : PASS
+quarantined_records.csv   : PASS
+
+Total files tested: 7
+Passed: 7
+Failed: 0
+RESULT: ETL IDEMPOTENCY TEST PASSED
