@@ -599,7 +599,10 @@ def clean_all_datasets(datasets):
 # Standalone execution for testing
 if __name__ == "__main__":
 
-    from load_data import load_all_datasets
+    if __package__:
+        from .load_data import load_all_datasets
+    else:
+        from load_data import load_all_datasets
 
     datasets = load_all_datasets()
 

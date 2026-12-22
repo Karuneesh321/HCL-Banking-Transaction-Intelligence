@@ -58,20 +58,27 @@ SCHEMAS = {
 }
 
 
+
+if __package__:
+    from .python_pipeline_fixture import build_workspace
+else:
+    from python_pipeline_fixture import build_workspace
+
 class TestPythonETL(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
+        cls.fixture_root = build_workspace(cls.addClassCleanup, detection=False)
         cls.raw = {
             name: pd.read_csv(
-                RAW / f"{name}.csv", dtype=str
+                cls.fixture_root / "data" / "raw" / f"{name}.csv", dtype=str
             )
             for name in EXPECTED_RAW
         }
 
         cls.cleaned = {
             name: pd.read_csv(
-                CLEANED / f"{name}.csv", dtype=str
+                cls.fixture_root / "data" / "cleaned" / f"{name}.csv", dtype=str
             )
             for name in EXPECTED_CLEANED
         }
@@ -82,22 +89,22 @@ class TestPythonETL(unittest.TestCase):
         cls.transactions = cls.cleaned["Transactions"]
 
         cls.summary = pd.read_csv(
-            REPORTS / "processing_summary.csv"
+            cls.fixture_root / "data" / "reports" / "processing_summary.csv"
         )
 
         cls.quarantine = pd.read_csv(
-            REPORTS / "quarantined_records.csv"
+            cls.fixture_root / "data" / "reports" / "quarantined_records.csv"
         )
 
         cls.quality = pd.read_csv(
-            REPORTS / "data_quality_report.csv"
+            cls.fixture_root / "data" / "reports" / "data_quality_report.csv"
         )
 
     def test_01_raw_dataset_availability(self):
         for name in EXPECTED_RAW:
             with self.subTest(dataset=name):
                 self.assertTrue(
-                    (RAW / f"{name}.csv").is_file()
+                    (self.fixture_root / "data" / "raw" / f"{name}.csv").is_file()
                 )
 
     def test_02_raw_record_counts(self):

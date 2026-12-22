@@ -5,11 +5,18 @@ import time
 
 import pandas as pd
 
-from detection_rules import (
-    load_detection_data,
-    run_detection_rules,
-    RULE_CONFIG
-)
+if __package__:
+    from .detection_rules import (
+        load_detection_data,
+        run_detection_rules,
+        RULE_CONFIG
+    )
+else:
+    from detection_rules import (
+        load_detection_data,
+        run_detection_rules,
+        RULE_CONFIG
+    )
 
 
 # ==================================================

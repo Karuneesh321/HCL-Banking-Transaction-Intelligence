@@ -1,0 +1,160 @@
+test_01_high_value_transaction (test_python_detection.TestPythonDetection.test_01_high_value_transaction) ... ok
+test_02_rapid_transaction_detection (test_python_detection.TestPythonDetection.test_02_rapid_transaction_detection) ... ok
+test_03_daily_transaction_frequency (test_python_detection.TestPythonDetection.test_03_daily_transaction_frequency) ... ok
+test_04_geographical_inconsistency (test_python_detection.TestPythonDetection.test_04_geographical_inconsistency) ... ok
+test_05_failures_followed_by_success (test_python_detection.TestPythonDetection.test_05_failures_followed_by_success) ... ok
+test_06_restricted_account_activity (test_python_detection.TestPythonDetection.test_06_restricted_account_activity) ... ok
+test_07_historical_debit_detection (test_python_detection.TestPythonDetection.test_07_historical_debit_detection) ... ok
+test_08_total_rule_alert_count (test_python_detection.TestPythonDetection.test_08_total_rule_alert_count) ... ok
+test_09_duplicate_alert_prevention (test_python_detection.TestPythonDetection.test_09_duplicate_alert_prevention) ... ok
+test_10_valid_transaction_references (test_python_detection.TestPythonDetection.test_10_valid_transaction_references) ... ok
+test_11_valid_account_references (test_python_detection.TestPythonDetection.test_11_valid_account_references) ... ok
+test_12_risk_score_boundaries (test_python_detection.TestPythonDetection.test_12_risk_score_boundaries) ... ok
+test_13_risk_category_consistency (test_python_detection.TestPythonDetection.test_13_risk_category_consistency) ... ok
+test_14_risk_score_aggregation (test_python_detection.TestPythonDetection.test_14_risk_score_aggregation) ... ok
+test_15_transaction_level_record_counts (test_python_detection.TestPythonDetection.test_15_transaction_level_record_counts) ... ok
+test_16_unique_transaction_risk_records (test_python_detection.TestPythonDetection.test_16_unique_transaction_risk_records) ... ok
+test_17_suspicious_transaction_consistency (test_python_detection.TestPythonDetection.test_17_suspicious_transaction_consistency) ... ok
+test_18_unflagged_transaction_risk_scores (test_python_detection.TestPythonDetection.test_18_unflagged_transaction_risk_scores) ... ok
+test_19_rule_summary_reconciliation (test_python_detection.TestPythonDetection.test_19_rule_summary_reconciliation) ... ok
+test_20_controlled_scenario_validation (test_python_detection.TestPythonDetection.test_20_controlled_scenario_validation) ... ok
+test_01_raw_dataset_availability (test_python_etl.TestPythonETL.test_01_raw_dataset_availability) ... ok
+test_02_raw_record_counts (test_python_etl.TestPythonETL.test_02_raw_record_counts) ... ok
+test_03_dataset_schema_validation (test_python_etl.TestPythonETL.test_03_dataset_schema_validation) ... ok
+test_04_cleaned_record_counts (test_python_etl.TestPythonETL.test_04_cleaned_record_counts) ... ok
+test_05_primary_key_uniqueness (test_python_etl.TestPythonETL.test_05_primary_key_uniqueness) ... ok
+test_06_missing_primary_keys (test_python_etl.TestPythonETL.test_06_missing_primary_keys) ... ok
+test_07_customer_foreign_keys (test_python_etl.TestPythonETL.test_07_customer_foreign_keys) ... ok
+test_08_branch_foreign_keys (test_python_etl.TestPythonETL.test_08_branch_foreign_keys) ... ok
+test_09_account_foreign_keys (test_python_etl.TestPythonETL.test_09_account_foreign_keys) ... ok
+test_10_positive_transaction_amounts (test_python_etl.TestPythonETL.test_10_positive_transaction_amounts) ... ok
+test_11_nonnegative_account_balances (test_python_etl.TestPythonETL.test_11_nonnegative_account_balances) ... ok
+test_12_transaction_date_standardization (test_python_etl.TestPythonETL.test_12_transaction_date_standardization) ... ok
+test_13_transaction_time_standardization (test_python_etl.TestPythonETL.test_13_transaction_time_standardization) ... ok
+test_14_transaction_type_validation (test_python_etl.TestPythonETL.test_14_transaction_type_validation) ... ok
+test_15_transaction_status_validation (test_python_etl.TestPythonETL.test_15_transaction_status_validation) ... ok
+test_16_record_reconciliation (test_python_etl.TestPythonETL.test_16_record_reconciliation) ... ok
+test_17_quarantined_records (test_python_etl.TestPythonETL.test_17_quarantined_records) ... ok
+test_18_data_quality_report (test_python_etl.TestPythonETL.test_18_data_quality_report) ... ok
+test_19_branch_name_consistency (test_python_etl.TestPythonETL.test_19_branch_name_consistency) ... ok
+test_20_account_opening_date_validation (test_python_etl.TestPythonETL.test_20_account_opening_date_validation) ... ok
+test_01_duplicate_transaction_three_times (test_python_incidents.TestPythonIncidents.test_01_duplicate_transaction_three_times) ... 
+INC-01: Duplicate transaction ID
+Input records: 3
+Valid records retained: 1
+Duplicate records quarantined: 2
+RESULT: PASS
+ok
+test_02_missing_account_id (test_python_incidents.TestPythonIncidents.test_02_missing_account_id) ... 
+INC-02: Missing account ID
+Input records: 1
+Valid records retained: 0
+Incomplete records quarantined: 1
+RESULT: PASS
+ok
+test_03_negative_transaction_amount (test_python_incidents.TestPythonIncidents.test_03_negative_transaction_amount) ... 
+INC-03: Negative transaction amount
+Transaction amount: INR -5000
+Valid records retained: 0
+Invalid records quarantined: 1
+Action: Review possible refund or reversal
+RESULT: PASS
+ok
+test_04_excessive_daily_transactions (test_python_incidents.TestPythonIncidents.test_04_excessive_daily_transactions) ... 
+INC-04: Excessive daily transactions
+Transactions in one day: 25
+Daily threshold: 10
+Expected R03 alerts: 15
+Actual R03 alerts: 15
+RESULT: PASS
+ok
+test_input_changes_detection_output (test_python_pipeline_execution.TestPipelineExecution.test_input_changes_detection_output) ... 
+Fresh ETL execution: PASS
+Fresh detection execution: PASS
+Changed input changes detection: PASS
+Module and direct script execution: PASS
+ok
+test_01_transaction_count_reconciliation (test_python_reconciliation.TestPythonReconciliation.test_01_transaction_count_reconciliation) ... 
+CHECK 01: Transaction reconciliation
+Raw transactions: 30000
+Rejected transactions: 439
+Cleaned transactions: 29561
+Dashboard source records: 29561
+RESULT: PASS
+ok
+test_02_dashboard_mismatch_simulation (test_python_reconciliation.TestPythonReconciliation.test_02_dashboard_mismatch_simulation) ... 
+CHECK 02: Dashboard mismatch simulation
+Expected transaction count: 29561
+Incorrect dashboard count: 29571
+Duplicate records introduced: 10
+Mismatch detected: PASS
+Corrected dashboard count: 29561
+RESULT: PASS
+ok
+test_03_suspicious_transaction_reconciliation (test_python_reconciliation.TestPythonReconciliation.test_03_suspicious_transaction_reconciliation) ... 
+CHECK 03: Suspicious activity reconciliation
+Total rule alerts: 208
+Unique suspicious transactions: 208
+Dashboard suspicious count: 208
+RESULT: PASS
+ok
+test_04_transaction_status_reconciliation (test_python_reconciliation.TestPythonReconciliation.test_04_transaction_status_reconciliation) ... 
+CHECK 04: Transaction status reconciliation
+Failed: 1,814
+Pending: 577
+Success: 27,170
+RESULT: PASS
+ok
+test_05_risk_category_reconciliation (test_python_reconciliation.TestPythonReconciliation.test_05_risk_category_reconciliation) ... 
+CHECK 05: Risk category reconciliation
+Low: 29,353
+Medium: 204
+High: 4
+RESULT: PASS
+ok
+test_06_transaction_amount_reconciliation (test_python_reconciliation.TestPythonReconciliation.test_06_transaction_amount_reconciliation) ... 
+CHECK 06: Transaction amount reconciliation
+Cleaned amount: INR 371,809,718.18
+Dashboard source amount: INR 371,809,718.18
+RESULT: PASS
+ok
+test_01_etl_failure_and_recovery (test_python_recovery.TestPythonRecovery.test_01_etl_failure_and_recovery) ... 
+=== INC-05: ETL FAILURE AND RECOVERY ===
+
+STEP 1: Isolated test environment created
+
+STEP 2: Simulated missing input file
+Missing file: Transactions.csv
+
+STEP 3: Failure detection
+Exit code: 1
+Failure detected: PASS
+No cleaned transaction file created: PASS
+
+STEP 4: Missing file restored
+
+STEP 5: Restarting ETL pipeline
+Exit code: 0
+Pipeline restart: PASS
+
+STEP 6: Recovered output validation
+Customers: 1,000 records - PASS
+Branches: 20 records - PASS
+Accounts: 1,190 records - PASS
+Transactions: 29,561 records - PASS
+
+STEP 7: Recovery reconciliation
+Raw records: 32,220
+Valid records: 31,771
+Rejected records: 449
+Duplicate primary keys: 0
+Recovered datasets match baseline: PASS
+Original datasets untouched: PASS
+
+RESULT: ETL FAILURE AND RECOVERY PASSED
+ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 19.080s
+
+OK

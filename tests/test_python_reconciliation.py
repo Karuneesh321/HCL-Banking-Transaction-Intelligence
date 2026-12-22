@@ -10,33 +10,40 @@ ROOT = Path(__file__).resolve().parents[1]
 REPORTS = ROOT / "data" / "reports"
 
 
+
+if __package__:
+    from .python_pipeline_fixture import build_workspace
+else:
+    from python_pipeline_fixture import build_workspace
+
 class TestPythonReconciliation(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
+        cls.fixture_root = build_workspace(cls.addClassCleanup, detection=True)
 
         cls.raw = pd.read_csv(
-            ROOT / "data" / "raw" / "Transactions.csv"
+            cls.fixture_root / "data" / "raw" / "Transactions.csv"
         )
 
         cls.cleaned = pd.read_csv(
-            ROOT / "data" / "cleaned" / "Transactions.csv"
+            cls.fixture_root / "data" / "cleaned" / "Transactions.csv"
         )
 
         cls.risk = pd.read_csv(
-            REPORTS / "transaction_risk_scores.csv"
+            cls.fixture_root / "data" / "reports" / "transaction_risk_scores.csv"
         )
 
         cls.alerts = pd.read_csv(
-            REPORTS / "suspicious_activity_alerts.csv"
+            cls.fixture_root / "data" / "reports" / "suspicious_activity_alerts.csv"
         )
 
         cls.suspicious = pd.read_csv(
-            REPORTS / "suspicious_transactions.csv"
+            cls.fixture_root / "data" / "reports" / "suspicious_transactions.csv"
         )
 
         cls.summary = pd.read_csv(
-            REPORTS / "processing_summary.csv"
+            cls.fixture_root / "data" / "reports" / "processing_summary.csv"
         )
 
     def test_01_transaction_count_reconciliation(self):
